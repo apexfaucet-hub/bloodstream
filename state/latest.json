@@ -1,14 +1,14 @@
 {
- "at": "2026-11-30T13:05:01Z",
+ "at": "2026-11-30T13:35:02Z",
  "hl_account": {
   "address": "0x0BA8d43e0176324B5a6Ae68e64c37f64e734aE73",
-  "account_value": 1.730048,
+  "account_value": 1.679648,
   "open_positions": [
    {
     "coin": "AVAX",
     "szi": "1.5",
     "entry": "7.3054",
-    "upnl": "-1.3329"
+    "upnl": "-1.3833"
    }
   ],
   "deposited_usdc": 8.974045,
@@ -1133,23 +1133,34 @@
      "ent": 0.0093,
      "gap": 0.1055
     }
+   },
+   "Cd9hBXZSFyLJsAb91Z7Vrw2P6zETDRRQdBcCGJ3KJxPR": {
+    "mint": "CwAqT6tvNDJPvFiGwEUFL4KgN3555dFkiP3FUPc6mg6j",
+    "tokRaw": 4845402830599967,
+    "costLamports": 4000000000,
+    "t": 1796045067539,
+    "entry": 8.143089466755387e-07,
+    "sig": "3bfg3zRBwpxH3rtsAWBD1a5Poqbx1oCLtHY53HdArfu7PoukG2Ri5yk328Z5oHbNhe1U7Lsg7o2KVvWmtnDq6yEv",
+    "poolXnt": 362002500227,
+    "tpPct": 10,
+    "tier": "probe",
+    "dipPct": 40,
+    "brain": {
+     "w": 0,
+     "f": -1,
+     "l": 0,
+     "c": 0,
+     "h": 0.0395,
+     "score": -0.1921,
+     "mult": 1,
+     "hurst": null,
+     "half": null,
+     "ent": 0.0093,
+     "gap": 0.3701
+    }
    }
   },
   "last_trades": [
-   {
-    "event": "buy",
-    "pool": "9Pjbe3xCcLnkN4wHysjxpxT5HpZLDJz48RCU82D1zhZG",
-    "mint": "4wxJFFnRSCgFgS8GvWH9iHgSjFsKbQpXkBG5Y826cbvw",
-    "xnt": 5.9073,
-    "dipPct": 33.84,
-    "price": 10306.911264221113,
-    "tier": "std",
-    "smartNetXnt": 0,
-    "score": -0.0845,
-    "brainMult": 1,
-    "sig": "2ZNpfmFpCiHj77KZuN5yr1mg4dYu6CMBrcso23UhV36SdD4CqJE3BtqwQUzYCgaQxi7PnNb5oALzQ3rGNS8b4fEE",
-    "at": "2026-11-27T23:29:28.686Z"
-   },
    {
     "event": "exit-want",
     "why": "recycle",
@@ -1380,6 +1391,20 @@
     "brainMult": 1,
     "sig": "5TmQ96HzSXoRRvdrTsdg5B1fkxBgrvn6zxXj1us6igzzHhz9CsyM9PKgcgB2dxKU2vRdoVKJ8417sDDnDcBLg42Q",
     "at": "2026-11-30T11:57:01.270Z"
+   },
+   {
+    "event": "buy",
+    "pool": "Cd9hBXZSFyLJsAb91Z7Vrw2P6zETDRRQdBcCGJ3KJxPR",
+    "mint": "CwAqT6tvNDJPvFiGwEUFL4KgN3555dFkiP3FUPc6mg6j",
+    "xnt": 4,
+    "dipPct": 40,
+    "price": 8.143089466755387e-07,
+    "tier": "probe",
+    "smartNetXnt": 0,
+    "score": -0.1921,
+    "brainMult": 1,
+    "sig": "3bfg3zRBwpxH3rtsAWBD1a5Poqbx1oCLtHY53HdArfu7PoukG2Ri5yk328Z5oHbNhe1U7Lsg7o2KVvWmtnDq6yEv",
+    "at": "2026-11-30T13:24:28.817Z"
    }
   ],
   "realised_xnt": 1.95451
