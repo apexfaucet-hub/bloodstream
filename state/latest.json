@@ -1,14 +1,14 @@
 {
- "at": "2026-11-30T13:35:02Z",
+ "at": "2026-11-30T14:05:02Z",
  "hl_account": {
   "address": "0x0BA8d43e0176324B5a6Ae68e64c37f64e734aE73",
-  "account_value": 1.679648,
+  "account_value": 1.615436,
   "open_positions": [
    {
     "coin": "AVAX",
     "szi": "1.5",
     "entry": "7.3054",
-    "upnl": "-1.3833"
+    "upnl": "-1.4475"
    }
   ],
   "deposited_usdc": 8.974045,
@@ -1158,15 +1158,34 @@
      "ent": 0.0093,
      "gap": 0.3701
     }
+   },
+   "3UKCCv78bgqRJGfqhMXJnGhk4XHBp6F6dcPgrzmTZ5tu": {
+    "mint": "mrej2ckuXhbuzpa331AvxvvVUAbV4DyTLcLLEp6Brb5",
+    "tokRaw": 112895537771,
+    "costLamports": 4804760643,
+    "t": 1796047027903,
+    "entry": 0.04204660187613541,
+    "sig": "NyzEbtRHPep8RMwdU1Rm84SK7LWpqvDtuDYkNVgVAKqafPAhbtPcv9BrRjoBKjkrUpP7D1eTCHZpHsqGHqoxXkU",
+    "poolXnt": 192190425759,
+    "tpPct": 10,
+    "tier": "std",
+    "dipPct": 47.05,
+    "brain": {
+     "w": 0,
+     "f": -0.9828,
+     "l": 0.4259,
+     "c": 0,
+     "h": 0.0395,
+     "score": -0.1035,
+     "mult": 1,
+     "hurst": 0.4826,
+     "half": 16.96,
+     "ent": 0.0758,
+     "gap": 0.076
+    }
    }
   },
   "last_trades": [
-   {
-    "event": "exit-want",
-    "why": "recycle",
-    "piggySkim": 0,
-    "at": "2026-11-28T02:44:01.923Z"
-   },
    {
     "event": "sell",
     "why": "recycle",
@@ -1405,6 +1424,20 @@
     "brainMult": 1,
     "sig": "3bfg3zRBwpxH3rtsAWBD1a5Poqbx1oCLtHY53HdArfu7PoukG2Ri5yk328Z5oHbNhe1U7Lsg7o2KVvWmtnDq6yEv",
     "at": "2026-11-30T13:24:28.817Z"
+   },
+   {
+    "event": "buy",
+    "pool": "3UKCCv78bgqRJGfqhMXJnGhk4XHBp6F6dcPgrzmTZ5tu",
+    "mint": "mrej2ckuXhbuzpa331AvxvvVUAbV4DyTLcLLEp6Brb5",
+    "xnt": 4.8048,
+    "dipPct": 47.05,
+    "price": 0.04204660187613541,
+    "tier": "std",
+    "smartNetXnt": 0,
+    "score": -0.1035,
+    "brainMult": 1,
+    "sig": "NyzEbtRHPep8RMwdU1Rm84SK7LWpqvDtuDYkNVgVAKqafPAhbtPcv9BrRjoBKjkrUpP7D1eTCHZpHsqGHqoxXkU",
+    "at": "2026-11-30T13:57:09.180Z"
    }
   ],
   "realised_xnt": 1.95451
