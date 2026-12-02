@@ -1,14 +1,14 @@
 {
- "at": "2026-12-02T07:05:05Z",
+ "at": "2026-12-02T07:35:02Z",
  "hl_account": {
   "address": "0x0BA8d43e0176324B5a6Ae68e64c37f64e734aE73",
-  "account_value": 1.791412,
+  "account_value": 1.778362,
   "open_positions": [
    {
     "coin": "AVAX",
     "szi": "1.5",
     "entry": "7.3054",
-    "upnl": "-1.26885"
+    "upnl": "-1.2819"
    }
   ],
   "deposited_usdc": 8.974045,
@@ -1158,62 +1158,9 @@
      "ent": 0.0093,
      "gap": 0.1527
     }
-   },
-   "CxfqsTnGQ6irNpFBEJwHWiepGh3WJTaLxEKSi5WBJieA": {
-    "mint": "EHca8R5L6dL5E6dHNaE6of9JSjMQ9uvBnrmXqffkdJTV",
-    "tokRaw": 184509616874,
-    "costLamports": 924382196,
-    "t": 1796158360418,
-    "entry": 0.004913690843505608,
-    "sig": "5bNSbuMZcAe9yqtdWwwa1cGEKnmgm8VE5Qb2VgQ9bHHnzQtmmB2wV5gdZi6JFCRoTKdEyC8TfbrsawCtWpdLVLcV",
-    "poolXnt": 36975287864,
-    "tpPct": 10,
-    "tier": "std",
-    "dipPct": 8.49,
-    "brain": {
-     "w": 0,
-     "f": 0,
-     "l": 0,
-     "c": 0,
-     "h": 0.0385,
-     "score": 0.0077,
-     "mult": 1,
-     "hurst": 0.5029,
-     "half": 20.33,
-     "ent": 0.0445,
-     "gap": 0.0768
-    }
    }
   },
   "last_trades": [
-   {
-    "event": "buy",
-    "pool": "7rMyWpgXzmoZnZVdXk4AUaKc7tnnbZcvFFFUCNK79W8S",
-    "mint": "9RLrQAaCYf9LxuWYaREDzFtxcXyhFxFFVD6qSgnzbfX2",
-    "xnt": 4,
-    "dipPct": 7.29,
-    "price": 7.497065470141795e-06,
-    "tier": "probe",
-    "smartNetXnt": 0,
-    "score": -0.1921,
-    "brainMult": 1,
-    "sig": "JAQoBou9T1kBFCkFARsdBfRPB8HskQgptJFjcauiboxovbq63WJApj8qC7ahggxTrCwLuqaueiH7HZP5gSRUjJt",
-    "at": "2026-11-29T07:53:33.058Z"
-   },
-   {
-    "event": "buy",
-    "pool": "9Yef5bCLr2N2ad6YhiAhU3yE2DAcs9TvaAwuXNELYM9b",
-    "mint": "7FsciYm7uhctq2qti5LRGJY7ZdnbyiEhGqVqE2tAtcYb",
-    "xnt": 4,
-    "dipPct": 11.59,
-    "price": 3.4527788541836757e-06,
-    "tier": "probe",
-    "smartNetXnt": 0,
-    "score": -0.1921,
-    "brainMult": 1,
-    "sig": "5TmQ96HzSXoRRvdrTsdg5B1fkxBgrvn6zxXj1us6igzzHhz9CsyM9PKgcgB2dxKU2vRdoVKJ8417sDDnDcBLg42Q",
-    "at": "2026-11-30T11:57:01.270Z"
-   },
    {
     "event": "buy",
     "pool": "Cd9hBXZSFyLJsAb91Z7Vrw2P6zETDRRQdBcCGJ3KJxPR",
@@ -1442,9 +1389,30 @@
     "piggyXnt": 0,
     "sig": "54TRdcvFgEZ83iGNN6DvWNS235NfVqq7GD1RJGvnDQa199H9ZyHjeN1CM6LEanhWsBQY5tTEVhRqNndJiMB5JsUw",
     "at": "2026-12-01T21:40:13.607Z"
+   },
+   {
+    "event": "exit-want",
+    "why": "tp",
+    "piggySkim": 0,
+    "at": "2026-12-02T07:21:27.893Z"
+   },
+   {
+    "event": "sell",
+    "why": "tp",
+    "pool": "CxfqsTnGQ6irNpFBEJwHWiepGh3WJTaLxEKSi5WBJieA",
+    "mint": "EHca8R5L6dL5E6dHNaE6of9JSjMQ9uvBnrmXqffkdJTV",
+    "xntBack": 1.056194904,
+    "cost": 0.924382196,
+    "pnlPct": 14.26,
+    "tier": "std",
+    "dipPct": 8.49,
+    "tpPct": 10,
+    "piggyXnt": 0,
+    "sig": "2myBVSarcfuWNQXfKc32Cvcw77v8KPeKBX6hkjJWJto9WBs6m6m7YbnLynJUarBuGWmDGjdWrd2ApkVEEv2dvt5J",
+    "at": "2026-12-02T07:21:28.608Z"
    }
   ],
-  "realised_xnt": 1.6842
+  "realised_xnt": 1.81601
  },
  "last_apply": "unchanged"
 }
