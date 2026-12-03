@@ -1,25 +1,25 @@
 {
- "at": "2026-12-03T21:05:01Z",
+ "at": "2026-12-03T21:35:01Z",
  "hl_account": {
   "address": "0x0BA8d43e0176324B5a6Ae68e64c37f64e734aE73",
-  "account_value": 1.374414,
-  "open_positions": [
-   {
-    "coin": "AVAX",
-    "szi": "1.5",
-    "entry": "7.3054",
-    "upnl": "-1.6881"
-   }
-  ],
+  "account_value": 1.612984,
+  "open_positions": [],
   "deposited_usdc": 8.974045,
   "floor_usdc": 2.5
  },
  "last_24h": {
-  "closed_pnl": 0.0,
-  "fees": 0.0,
-  "fills": 0
+  "closed_pnl": -1.44525,
+  "fees": 0.00428,
+  "fills": 1
  },
- "per_coin_7d": {},
+ "per_coin_7d": {
+  "AVAX": {
+   "fills": 1,
+   "closed_pnl": -1.44525,
+   "fees": 0.00428,
+   "net": -1.44953
+  }
+ },
  "scalper_exits_recent": {
   "time-maker": {
    "n": 17,
@@ -40,32 +40,14 @@
    "n": 3,
    "pnl_gross": -0.38148,
    "avg_held_s": 271
+  },
+  "restart": {
+   "n": 1,
+   "pnl_gross": -1.44885,
+   "avg_held_s": 0
   }
  },
  "scalper_last_events": [
-  {
-   "event": "entry",
-   "coin": "MON",
-   "side": "long",
-   "px": 0.01837,
-   "sz": 571.0,
-   "lev": 4,
-   "notional": 10.49,
-   "move60s": -0.00407,
-   "how": "maker",
-   "at": "2026-11-04T23:56:14Z"
-  },
-  {
-   "event": "exit",
-   "coin": "MON",
-   "why": "time-maker",
-   "entry": 0.01837,
-   "exit": 0.018345,
-   "sz": 571.0,
-   "pnl_gross": -0.01427,
-   "held_s": 312,
-   "at": "2026-11-05T00:01:26Z"
-  },
   {
    "event": "entry-resting",
    "coin": "LINK",
@@ -367,6 +349,29 @@
     "lev": 4
    },
    "at": "2026-11-11T12:36:28Z"
+  },
+  {
+   "event": "exit",
+   "coin": "AVAX",
+   "why": "restart",
+   "exit": 6.3419,
+   "sz": "1.5",
+   "pnl_gross": -1.44885,
+   "at": "2026-12-03T21:27:00Z"
+  },
+  {
+   "event": "start",
+   "coins": 40,
+   "floor": 2.5,
+   "rule": {
+    "z": 9.0,
+    "tp": 0.65,
+    "sl": 3.0,
+    "hold_s": 300.0,
+    "notional": 10.5,
+    "lev": 4
+   },
+   "at": "2026-12-03T21:27:00Z"
   }
  ],
  "scalper_params_now": {
@@ -1288,20 +1293,6 @@
   "last_trades": [
    {
     "event": "buy",
-    "pool": "J9iYHaqqgBt2AM4mmri45ccBcTbfUXi9bE3sW5CsdhAj",
-    "mint": "Pumps1XfLYk4DttvL4ai9WsKtqPvoT5DE3AsijSzb2C",
-    "xnt": 2,
-    "dipPct": 32.68,
-    "price": 2.5285471865606244e-07,
-    "tier": "probe",
-    "smartNetXnt": 0,
-    "score": 0.1731,
-    "brainMult": 1,
-    "sig": "4nGPyLGNb77TM95tPooBYG3Z17jQ8HEPs8ctGo47ud8twx9M4iXvgL4vXHf6h8Y8UmaXT1rfAoUe61sy2AHcUkpn",
-    "at": "2026-12-02T15:06:30.193Z"
-   },
-   {
-    "event": "buy",
     "pool": "DcaBpH98cV5w7oy6cQPwRkfuFkRxXHE4SmJ7aR47vnaR",
     "mint": "8m1a5vkgj6PiAQrvwvuceVaYjpsqwxq3JivPg7qTvgvT",
     "xnt": 1.3204,
@@ -1530,6 +1521,32 @@
     "brainMult": 1,
     "sig": "4js4VgatHJdHCS5VV8PGZHAxFsZ3xUdVrEh3gzaR32CFRRPYsung95G5b7RM9LXMmme7ZkiQydLJ7HvVsVPJpMgx",
     "at": "2026-12-03T20:08:07.180Z"
+   },
+   {
+    "event": "start",
+    "wallet": "4zGbuYScnzb4Xe4ffiyfjufvpr6W1AN8jQdTyJV7Ly1M",
+    "pools": 156,
+    "probes": 94,
+    "smartWallets": 17,
+    "smartPools": 1,
+    "rule": {
+     "BUY_XNT": 5,
+     "MAX_POS": 160,
+     "RESERVE_XNT": 20,
+     "DIP_PCT": 7,
+     "TP_PCT": 8,
+     "SL_PCT": 100,
+     "MAX_HOLD_H": 720,
+     "sizeMult": 1.25,
+     "watchLimit": 1000,
+     "probeXnt": 4,
+     "maxNewBuys": 12,
+     "maxProbe": 80,
+     "deepPool": 0.04,
+     "deepCap": 0.3,
+     "recycleH": 2
+    },
+    "at": "2026-12-03T21:26:33.337Z"
    }
   ],
   "realised_xnt": -0.96698
