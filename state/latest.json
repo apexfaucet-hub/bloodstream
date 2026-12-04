@@ -1,23 +1,16 @@
 {
- "at": "2026-12-04T01:05:01Z",
+ "at": "2026-12-04T01:35:01Z",
  "hl_account": {
   "address": "0x0BA8d43e0176324B5a6Ae68e64c37f64e734aE73",
-  "account_value": 0.295029,
-  "open_positions": [
-   {
-    "coin": "BTC",
-    "szi": "0.0002",
-    "entry": "53291.0",
-    "upnl": "-0.0454"
-   }
-  ],
+  "account_value": 0.186101,
+  "open_positions": [],
   "deposited_usdc": 8.974045,
   "floor_usdc": 2.5
  },
  "last_24h": {
-  "closed_pnl": -1.8965,
-  "fees": 0.82532,
-  "fills": 134
+  "closed_pnl": -2.0461,
+  "fees": 0.83005,
+  "fills": 135
  },
  "per_coin_7d": {
   "AVAX": {
@@ -27,10 +20,10 @@
    "net": -1.44953
   },
   "BTC": {
-   "fills": 133,
-   "closed_pnl": -0.45125,
-   "fees": 0.82104,
-   "net": -1.27229
+   "fills": 134,
+   "closed_pnl": -0.60085,
+   "fees": 0.82577,
+   "net": -1.42662
   }
  },
  "scalper_exits_recent": {
