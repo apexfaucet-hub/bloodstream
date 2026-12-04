@@ -1,5 +1,5 @@
 {
- "at": "2026-12-04T23:05:02Z",
+ "at": "2026-12-04T23:35:03Z",
  "hl_account": {
   "address": "0x0BA8d43e0176324B5a6Ae68e64c37f64e734aE73",
   "account_value": 0.186101,
@@ -8,9 +8,9 @@
   "floor_usdc": 2.5
  },
  "last_24h": {
-  "closed_pnl": -0.60085,
-  "fees": 0.82577,
-  "fills": 134
+  "closed_pnl": -0.52725,
+  "fees": 0.74542,
+  "fills": 131
  },
  "per_coin_7d": {
   "AVAX": {
