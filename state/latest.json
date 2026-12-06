@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T17:05:03Z",
+ "at": "2026-12-06T17:35:05Z",
  "hl_account": {
   "address": "0x0BA8d43e0176324B5a6Ae68e64c37f64e734aE73",
   "account_value": 0.186101,
@@ -1271,45 +1271,84 @@
      "ent": 0.0278,
      "gap": 0.058
     }
+   },
+   "Gov3biAW4FJkpeqHp3NX4rLvzwFc11fgKGZomy7ii4dN": {
+    "mint": "4kBBEW78rgd4tnbXPftHSFGLDYQoiSEmmnYvUY1rzdUj",
+    "tokRaw": 3324708876056166,
+    "costLamports": 366869592,
+    "t": 1796577148335,
+    "entry": 1.0675264015649004e-14,
+    "sig": "oHu5ny8fruT5mvCFxawWk4Mq9vtdTk15dvNRmk36ZpAB224knTPFYGviVaoDZyHULH4y6wDHEPb6RHgRdimpQ1T",
+    "poolXnt": 14674783697,
+    "tpPct": 10,
+    "tier": "probe",
+    "dipPct": 8,
+    "brain": {
+     "w": 0,
+     "f": -1,
+     "l": 0,
+     "c": 0,
+     "h": 0.0419,
+     "score": -0.1916,
+     "mult": 1,
+     "hurst": 0.5113,
+     "half": null,
+     "ent": 0.0537,
+     "gap": 0.0246
+    }
+   },
+   "7iWbFz8YRuDeL8wqBRTCJp8NrbRPnmCsF8833nkEXUH5": {
+    "mint": "2HsCLiaXm2efKzTfLD5hcVeiMU3txS7xFCQtGsmDzWLZ",
+    "tokRaw": 115638900,
+    "costLamports": 4667507066,
+    "t": 1796577460784,
+    "entry": 0.03962876713817253,
+    "sig": "3Q7XBgDEH7h7SqrjsbZurEm5ozHL6x46Gq5S1sB3tGz3NsyFPb1b1k4SywEehpcEgb8QTLNNkjupYpqd1wFkysFj",
+    "poolXnt": 186700282653,
+    "tpPct": 10,
+    "tier": "std",
+    "dipPct": 26.23,
+    "brain": {
+     "w": 0,
+     "f": 0,
+     "l": 0,
+     "c": 0,
+     "h": 0.0419,
+     "score": 0.0084,
+     "mult": 1,
+     "hurst": null,
+     "half": null,
+     "ent": 0.0093,
+     "gap": 0.2406
+    }
+   },
+   "6vbbuPnb1HNbiRGaRvowSaaLiHJysQJS1GbTf9yQE6H": {
+    "mint": "5DPrcBCaocNdrCGiZKNCkWeCcXb5Pf6psMp6qnH27h6F",
+    "tokRaw": 426657039604,
+    "costLamports": 890223893,
+    "t": 1796577460784,
+    "entry": 2.0207063209021935e-06,
+    "sig": "4FBbjsm3VhLE89wwRN6juxGB7qAKzHadAHASfEmZbHq3iudELYWdhfdjB4nmVb5ghQgCRVzPjHsF3xCcycDMP6Zc",
+    "poolXnt": 36304727363,
+    "tpPct": 10,
+    "tier": "probe",
+    "dipPct": 25.45,
+    "brain": {
+     "w": 0,
+     "f": 0,
+     "l": 0,
+     "c": 0,
+     "h": 0.0419,
+     "score": 0.0084,
+     "mult": 1,
+     "hurst": null,
+     "half": 86.3,
+     "ent": 0.0093,
+     "gap": 0.2032
+    }
    }
   },
   "last_trades": [
-   {
-    "event": "sell",
-    "why": "recycle",
-    "pool": "7rMyWpgXzmoZnZVdXk4AUaKc7tnnbZcvFFFUCNK79W8S",
-    "mint": "9RLrQAaCYf9LxuWYaREDzFtxcXyhFxFFVD6qSgnzbfX2",
-    "xntBack": 4.044665956,
-    "cost": 4,
-    "pnlPct": 1.12,
-    "tier": "probe",
-    "dipPct": 7.29,
-    "tpPct": 10,
-    "piggyXnt": 0,
-    "sig": "4aW3A7wEYVn8otqRrtWnHeYVUawcqYSVppJFjcSgnRU5MuoBPfrVCW8gX9Lbm4r4Nmxg9ZXRMcPVoHneyPipieQh",
-    "at": "2026-12-03T16:12:37.533Z"
-   },
-   {
-    "event": "exit-want",
-    "why": "fair",
-    "piggySkim": 0,
-    "at": "2026-12-03T17:32:38.529Z"
-   },
-   {
-    "event": "sell",
-    "why": "fair",
-    "pool": "3dD5bwG74XHw9xbe93Ljuc27dec2FTPWtxUx6cfWV23y",
-    "mint": "8w6mFVkV3uwvPpNA2b813RqW9fSb7f2Fum4mtG3Fe4Y7",
-    "xntBack": 0.479370596,
-    "cost": 0.46250005,
-    "pnlPct": 3.65,
-    "tier": "probe",
-    "dipPct": 38.68,
-    "tpPct": 10,
-    "piggyXnt": 0,
-    "sig": "4GAXfsNpZogxCiM5XQodhPrz9wpo4mx47jYm4aNC4QVxnjn7VbHS25NcnK8HFH6yhzGFBJEq2aBaFqeAvHPfgYJT",
-    "at": "2026-12-03T17:32:39.180Z"
-   },
    {
     "event": "buy",
     "pool": "3dD5bwG74XHw9xbe93Ljuc27dec2FTPWtxUx6cfWV23y",
@@ -1524,9 +1563,51 @@
     "piggyXnt": 0,
     "sig": "Vr6adXUCaU4YuLS22eX5ErJVKobfLyMzXsgHUzfWTdFqHn38pn3Rp7eGh4qeDCfvUgbxkPzT4KJaaoWdwntBAwi",
     "at": "2026-12-06T13:12:44.145Z"
+   },
+   {
+    "event": "buy",
+    "pool": "Gov3biAW4FJkpeqHp3NX4rLvzwFc11fgKGZomy7ii4dN",
+    "mint": "4kBBEW78rgd4tnbXPftHSFGLDYQoiSEmmnYvUY1rzdUj",
+    "xnt": 0.3669,
+    "dipPct": 8,
+    "price": 1.0675264015649004e-14,
+    "tier": "probe",
+    "smartNetXnt": 0,
+    "score": -0.1916,
+    "brainMult": 1,
+    "sig": "oHu5ny8fruT5mvCFxawWk4Mq9vtdTk15dvNRmk36ZpAB224knTPFYGviVaoDZyHULH4y6wDHEPb6RHgRdimpQ1T",
+    "at": "2026-12-06T17:12:30.068Z"
+   },
+   {
+    "event": "buy",
+    "pool": "7iWbFz8YRuDeL8wqBRTCJp8NrbRPnmCsF8833nkEXUH5",
+    "mint": "2HsCLiaXm2efKzTfLD5hcVeiMU3txS7xFCQtGsmDzWLZ",
+    "xnt": 4.6675,
+    "dipPct": 26.23,
+    "price": 0.03962876713817253,
+    "tier": "std",
+    "smartNetXnt": 0,
+    "score": 0.0084,
+    "brainMult": 1,
+    "sig": "3Q7XBgDEH7h7SqrjsbZurEm5ozHL6x46Gq5S1sB3tGz3NsyFPb1b1k4SywEehpcEgb8QTLNNkjupYpqd1wFkysFj",
+    "at": "2026-12-06T17:17:46.891Z"
+   },
+   {
+    "event": "buy",
+    "pool": "6vbbuPnb1HNbiRGaRvowSaaLiHJysQJS1GbTf9yQE6H",
+    "mint": "5DPrcBCaocNdrCGiZKNCkWeCcXb5Pf6psMp6qnH27h6F",
+    "xnt": 0.8902,
+    "dipPct": 25.45,
+    "price": 2.0207063209021935e-06,
+    "tier": "probe",
+    "smartNetXnt": 0,
+    "score": 0.0084,
+    "brainMult": 1,
+    "sig": "4FBbjsm3VhLE89wwRN6juxGB7qAKzHadAHASfEmZbHq3iudELYWdhfdjB4nmVb5ghQgCRVzPjHsF3xCcycDMP6Zc",
+    "at": "2026-12-06T17:17:48.033Z"
    }
   ],
-  "realised_xnt": 2.71034
+  "realised_xnt": 2.6488
  },
  "last_apply": "unchanged"
 }
