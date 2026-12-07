@@ -1,5 +1,5 @@
 {
- "at": "2026-12-07T21:35:04Z",
+ "at": "2026-12-07T22:05:02Z",
  "hl_account": {
   "address": "0x0BA8d43e0176324B5a6Ae68e64c37f64e734aE73",
   "account_value": 0.186101,
@@ -54,18 +54,6 @@
   }
  },
  "scalper_last_events": [
-  {
-   "event": "entry",
-   "coin": "LINK",
-   "side": "long",
-   "px": 11.427,
-   "sz": 0.9,
-   "lev": 4,
-   "notional": 10.28,
-   "move60s": -0.00244,
-   "how": "maker",
-   "at": "2026-11-05T00:03:46Z"
-  },
   {
    "event": "exit",
    "coin": "LINK",
@@ -380,6 +368,20 @@
    "isolated": true,
    "why": "hand-hold",
    "at": "2026-12-03T23:26:50Z"
+  },
+  {
+   "event": "start",
+   "coins": 39,
+   "floor": 2.5,
+   "rule": {
+    "z": 9.0,
+    "tp": 0.65,
+    "sl": 3.0,
+    "hold_s": 300.0,
+    "notional": 10.5,
+    "lev": 4
+   },
+   "at": "2026-12-07T21:55:57Z"
   }
  ],
  "scalper_params_now": {
@@ -1325,21 +1327,6 @@
   },
   "last_trades": [
    {
-    "event": "sell",
-    "why": "tp",
-    "pool": "9Pjbe3xCcLnkN4wHysjxpxT5HpZLDJz48RCU82D1zhZG",
-    "mint": "4wxJFFnRSCgFgS8GvWH9iHgSjFsKbQpXkBG5Y826cbvw",
-    "xntBack": 6.119996545,
-    "cost": 5.024888203,
-    "pnlPct": 21.79,
-    "tier": "std",
-    "dipPct": 29.28,
-    "tpPct": 10,
-    "piggyXnt": 0.19244,
-    "sig": "2FZKtp2U9U28Bio3cHcSTTAe3dcBskwwjjr2seDWrPYChJN24TxiKXwy3mivmUhuKbB2S1F2p1z5kRTEPTcJVUBd",
-    "at": "2026-12-06T07:14:16.530Z"
-   },
-   {
     "event": "exit-want",
     "why": "recycle",
     "piggySkim": 0,
@@ -1605,9 +1592,35 @@
     "brainMult": 1,
     "sig": "4xxPpKRNPtEZpfQL2RG8aQQxx26U1zJJ7va6mXZnV6M4tyr1234zg2QVSxWfeNGAPoJhCrgxSW1iaMq1rCyvuoq5",
     "at": "2026-12-07T17:51:54.912Z"
+   },
+   {
+    "event": "start",
+    "wallet": "4zGbuYScnzb4Xe4ffiyfjufvpr6W1AN8jQdTyJV7Ly1M",
+    "pools": 162,
+    "probes": 100,
+    "smartWallets": 19,
+    "smartPools": 4,
+    "rule": {
+     "BUY_XNT": 5,
+     "MAX_POS": 160,
+     "RESERVE_XNT": 20,
+     "DIP_PCT": 7,
+     "TP_PCT": 8,
+     "SL_PCT": 100,
+     "MAX_HOLD_H": 720,
+     "sizeMult": 1.25,
+     "watchLimit": 1000,
+     "probeXnt": 4,
+     "maxNewBuys": 12,
+     "maxProbe": 80,
+     "deepPool": 0.04,
+     "deepCap": 0.3,
+     "recycleH": 2
+    },
+    "at": "2026-12-07T21:55:52.554Z"
    }
   ],
-  "realised_xnt": 6.29911
+  "realised_xnt": 5.204
  },
  "last_apply": "unchanged"
 }
