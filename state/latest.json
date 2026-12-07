@@ -1,5 +1,5 @@
 {
- "at": "2026-12-07T08:05:04Z",
+ "at": "2026-12-07T08:35:04Z",
  "hl_account": {
   "address": "0x0BA8d43e0176324B5a6Ae68e64c37f64e734aE73",
   "account_value": 0.186101,
@@ -1329,20 +1329,6 @@
   "last_trades": [
    {
     "event": "buy",
-    "pool": "3dD5bwG74XHw9xbe93Ljuc27dec2FTPWtxUx6cfWV23y",
-    "mint": "8w6mFVkV3uwvPpNA2b813RqW9fSb7f2Fum4mtG3Fe4Y7",
-    "xnt": 0.5483,
-    "dipPct": 36.92,
-    "price": 4.77802988659637e-08,
-    "tier": "probe",
-    "smartNetXnt": 0,
-    "score": 0.0086,
-    "brainMult": 1,
-    "sig": "5QAgNVuQmJyLibwYHeE83nRSdorTRtpxCARg583miF9Exu4U1e2AkHnmoNd5AJMeP5WDHVUFWzJoJYZyR2ktohs",
-    "at": "2026-12-03T20:02:45.624Z"
-   },
-   {
-    "event": "buy",
     "pool": "3YwLwHy9hmWik3NNVwczHmdbKaRwUtvDuehQeHUJsSZ3",
     "mint": "CxsDTgahtDTb68rM59iQZEDJijcMH6tD7vAtiAWKRTxi",
     "xnt": 4.8933,
@@ -1595,6 +1581,32 @@
     "piggyXnt": 0,
     "sig": "PtrCz4Xe9W79PodKJ7V9P5BAGKPt74qcqV9FduroQGR3eSGLBSYJVdySLFJaGardWDYNDkAeeap4EEPWBaxLPJE",
     "at": "2026-12-07T07:31:51.664Z"
+   },
+   {
+    "event": "start",
+    "wallet": "4zGbuYScnzb4Xe4ffiyfjufvpr6W1AN8jQdTyJV7Ly1M",
+    "pools": 159,
+    "probes": 103,
+    "smartWallets": 17,
+    "smartPools": 1,
+    "rule": {
+     "BUY_XNT": 5,
+     "MAX_POS": 160,
+     "RESERVE_XNT": 26.5,
+     "DIP_PCT": 7,
+     "TP_PCT": 8,
+     "SL_PCT": 100,
+     "MAX_HOLD_H": 720,
+     "sizeMult": 1.25,
+     "watchLimit": 1000,
+     "probeXnt": 4,
+     "maxNewBuys": 12,
+     "maxProbe": 80,
+     "deepPool": 0.04,
+     "deepCap": 0.3,
+     "recycleH": 2
+    },
+    "at": "2026-12-07T08:27:36.713Z"
    }
   ],
   "realised_xnt": 2.51177
