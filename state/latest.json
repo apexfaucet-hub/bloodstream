@@ -1,5 +1,5 @@
 {
- "at": "2026-12-07T07:05:03Z",
+ "at": "2026-12-07T07:35:03Z",
  "hl_account": {
   "address": "0x0BA8d43e0176324B5a6Ae68e64c37f64e734aE73",
   "account_value": 0.186101,
@@ -1320,56 +1320,13 @@
      "half": null,
      "ent": 0.0093,
      "gap": 0.2406
-    }
-   },
-   "6vbbuPnb1HNbiRGaRvowSaaLiHJysQJS1GbTf9yQE6H": {
-    "mint": "5DPrcBCaocNdrCGiZKNCkWeCcXb5Pf6psMp6qnH27h6F",
-    "tokRaw": 426657039604,
-    "costLamports": 890223893,
-    "t": 1796577460784,
-    "entry": 2.0207063209021935e-06,
-    "sig": "4FBbjsm3VhLE89wwRN6juxGB7qAKzHadAHASfEmZbHq3iudELYWdhfdjB4nmVb5ghQgCRVzPjHsF3xCcycDMP6Zc",
-    "poolXnt": 36304727363,
-    "tpPct": 10,
-    "tier": "probe",
-    "dipPct": 25.45,
-    "brain": {
-     "w": 0,
-     "f": 0,
-     "l": 0,
-     "c": 0,
-     "h": 0.0419,
-     "score": 0.0084,
-     "mult": 1,
-     "hurst": null,
-     "half": 86.3,
-     "ent": 0.0093,
-     "gap": 0.2032
-    }
+    },
+    "tpArmed": true,
+    "tpPeakPnl": 10.337292931266884,
+    "tpPeakAt": 1796628708982
    }
   },
   "last_trades": [
-   {
-    "event": "exit-want",
-    "why": "tp",
-    "piggySkim": 0,
-    "at": "2026-12-03T19:06:38.523Z"
-   },
-   {
-    "event": "sell",
-    "why": "tp",
-    "pool": "3dD5bwG74XHw9xbe93Ljuc27dec2FTPWtxUx6cfWV23y",
-    "mint": "8w6mFVkV3uwvPpNA2b813RqW9fSb7f2Fum4mtG3Fe4Y7",
-    "xntBack": 0.681319984,
-    "cost": 0.477949065,
-    "pnlPct": 42.55,
-    "tier": "probe",
-    "dipPct": 51.79,
-    "tpPct": 10,
-    "piggyXnt": 0,
-    "sig": "3KTFLqw5FPQtaEv1NQKLorLNVJDC1WBYH7SAaF6B1pUcKHskGDA1v2YxoBcxXo46GdFZvMzozLAmpz5bwSWMZtKd",
-    "at": "2026-12-03T19:06:39.379Z"
-   },
    {
     "event": "buy",
     "pool": "3dD5bwG74XHw9xbe93Ljuc27dec2FTPWtxUx6cfWV23y",
@@ -1617,9 +1574,30 @@
      "recycleH": 2
     },
     "at": "2026-12-06T17:46:45.417Z"
+   },
+   {
+    "event": "exit-want",
+    "why": "recycle",
+    "piggySkim": 0,
+    "at": "2026-12-07T07:31:50.533Z"
+   },
+   {
+    "event": "sell",
+    "why": "recycle",
+    "pool": "6vbbuPnb1HNbiRGaRvowSaaLiHJysQJS1GbTf9yQE6H",
+    "mint": "5DPrcBCaocNdrCGiZKNCkWeCcXb5Pf6psMp6qnH27h6F",
+    "xntBack": 0.956565785,
+    "cost": 0.890223893,
+    "pnlPct": 7.45,
+    "tier": "probe",
+    "dipPct": 25.45,
+    "tpPct": 10,
+    "piggyXnt": 0,
+    "sig": "PtrCz4Xe9W79PodKJ7V9P5BAGKPt74qcqV9FduroQGR3eSGLBSYJVdySLFJaGardWDYNDkAeeap4EEPWBaxLPJE",
+    "at": "2026-12-07T07:31:51.664Z"
    }
   ],
-  "realised_xnt": 2.6488
+  "realised_xnt": 2.51177
  },
  "last_apply": "unchanged"
 }
