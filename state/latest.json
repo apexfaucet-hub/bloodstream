@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T21:35:03Z",
+ "at": "2026-12-09T22:05:02Z",
  "hl_account": {
   "address": "0x0BA8d43e0176324B5a6Ae68e64c37f64e734aE73",
   "account_value": 0.186101,
@@ -1304,27 +1304,6 @@
    {
     "event": "exit-want",
     "why": "tp",
-    "piggySkim": 0,
-    "at": "2026-12-07T10:01:53.596Z"
-   },
-   {
-    "event": "sell",
-    "why": "tp",
-    "pool": "7iWbFz8YRuDeL8wqBRTCJp8NrbRPnmCsF8833nkEXUH5",
-    "mint": "2HsCLiaXm2efKzTfLD5hcVeiMU3txS7xFCQtGsmDzWLZ",
-    "xntBack": 5.142847713,
-    "cost": 4.667507066,
-    "pnlPct": 10.18,
-    "tier": "std",
-    "dipPct": 26.23,
-    "tpPct": 10,
-    "piggyXnt": 0,
-    "sig": "hmt9HqkpN746888wL33sh6EP7JSYV1cyHeW6aJxJ8eXdi76HyggN16x1rMTcDwq1sKa9CuozuTwYwnjXgg8hHgf",
-    "at": "2026-12-07T10:01:53.962Z"
-   },
-   {
-    "event": "exit-want",
-    "why": "tp",
     "piggySkim": 0.74631,
     "at": "2026-12-07T10:13:30.005Z"
    },
@@ -1617,9 +1596,61 @@
      "recycleH": 2
     },
     "at": "2026-12-09T20:31:06.305Z"
+   },
+   {
+    "event": "start",
+    "wallet": "4zGbuYScnzb4Xe4ffiyfjufvpr6W1AN8jQdTyJV7Ly1M",
+    "pools": 159,
+    "probes": 101,
+    "smartWallets": 18,
+    "smartPools": 2,
+    "rule": {
+     "BUY_XNT": 5,
+     "MAX_POS": 160,
+     "RESERVE_XNT": 26.5,
+     "DIP_PCT": 7,
+     "TP_PCT": 8,
+     "SL_PCT": 100,
+     "MAX_HOLD_H": 720,
+     "sizeMult": 1.25,
+     "watchLimit": 1000,
+     "probeXnt": 4,
+     "maxNewBuys": 12,
+     "maxProbe": 80,
+     "deepPool": 0.04,
+     "deepCap": 0.3,
+     "recycleH": 2
+    },
+    "at": "2026-12-09T21:45:59.945Z"
+   },
+   {
+    "event": "start",
+    "wallet": "4zGbuYScnzb4Xe4ffiyfjufvpr6W1AN8jQdTyJV7Ly1M",
+    "pools": 159,
+    "probes": 100,
+    "smartWallets": 18,
+    "smartPools": 2,
+    "rule": {
+     "BUY_XNT": 5,
+     "MAX_POS": 160,
+     "RESERVE_XNT": 26.5,
+     "DIP_PCT": 7,
+     "TP_PCT": 8,
+     "SL_PCT": 100,
+     "MAX_HOLD_H": 720,
+     "sizeMult": 1.25,
+     "watchLimit": 1000,
+     "probeXnt": 4,
+     "maxNewBuys": 12,
+     "maxProbe": 80,
+     "deepPool": 0.04,
+     "deepCap": 0.3,
+     "recycleH": 2
+    },
+    "at": "2026-12-09T22:03:04.417Z"
    }
   ],
-  "realised_xnt": 1.42784
+  "realised_xnt": 0.9525
  },
  "last_apply": "unchanged"
 }
