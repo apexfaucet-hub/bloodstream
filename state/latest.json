@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T02:35:03Z",
+ "at": "2026-12-10T03:05:04Z",
  "hl_account": {
   "address": "0x0BA8d43e0176324B5a6Ae68e64c37f64e734aE73",
   "account_value": 0.186101,
@@ -1298,15 +1298,34 @@
      "ent": 0.0327,
      "gap": 0.3001
     }
+   },
+   "Ec3Keyy1yemycLRjh8PgkKiDJaD3w77UBLViwtB5zmSJ": {
+    "mint": "6qcfgsnzo2s1UpkVhKN9i79B4eibj2iEaREsbYcbyVgM",
+    "tokRaw": 11356691403864,
+    "costLamports": 863594122,
+    "t": 1796870584667,
+    "entry": 7.554488687768703e-05,
+    "sig": "665MwVZg18HWdYkqppttachgJrBZPkNX53WKXkF2gdujK1MpkMFypi6yY2EjNF3JVZxqxPNFK2iHmddin5Fig4ax",
+    "poolXnt": 5944071863161,
+    "tpPct": 8,
+    "tier": "deep",
+    "dipPct": 9.44,
+    "brain": {
+     "w": 0,
+     "f": -0.9497,
+     "l": 0,
+     "c": 0,
+     "h": 0.0462,
+     "score": -0.1807,
+     "mult": 1,
+     "hurst": 0.5887,
+     "half": null,
+     "ent": 0.033,
+     "gap": 0.0697
+    }
    }
   },
   "last_trades": [
-   {
-    "event": "exit-want",
-    "why": "tp",
-    "piggySkim": 0,
-    "at": "2026-12-07T10:13:32.058Z"
-   },
    {
     "event": "sell",
     "why": "tp",
@@ -1660,6 +1679,20 @@
     "from": 1,
     "openDdPct": -27.4,
     "at": "2026-12-09T22:14:02.385Z"
+   },
+   {
+    "event": "buy",
+    "pool": "Ec3Keyy1yemycLRjh8PgkKiDJaD3w77UBLViwtB5zmSJ",
+    "mint": "6qcfgsnzo2s1UpkVhKN9i79B4eibj2iEaREsbYcbyVgM",
+    "xnt": 0.8636,
+    "dipPct": 9.44,
+    "price": 7.554488687768703e-05,
+    "tier": "deep",
+    "smartNetXnt": 0,
+    "score": -0.1807,
+    "brainMult": 1,
+    "sig": "665MwVZg18HWdYkqppttachgJrBZPkNX53WKXkF2gdujK1MpkMFypi6yY2EjNF3JVZxqxPNFK2iHmddin5Fig4ax",
+    "at": "2026-12-10T02:43:06.476Z"
    }
   ],
   "realised_xnt": -3.30073
