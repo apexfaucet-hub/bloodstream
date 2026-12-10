@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T05:35:03Z",
+ "at": "2026-12-10T06:05:02Z",
  "hl_account": {
   "address": "0x0BA8d43e0176324B5a6Ae68e64c37f64e734aE73",
   "account_value": 0.186101,
@@ -1327,21 +1327,6 @@
   },
   "last_trades": [
    {
-    "event": "sell",
-    "why": "tp",
-    "pool": "3dD5bwG74XHw9xbe93Ljuc27dec2FTPWtxUx6cfWV23y",
-    "mint": "8w6mFVkV3uwvPpNA2b813RqW9fSb7f2Fum4mtG3Fe4Y7",
-    "xntBack": 0.733336628,
-    "cost": 0.548339015,
-    "pnlPct": 33.74,
-    "tier": "probe",
-    "dipPct": 36.92,
-    "tpPct": 10,
-    "piggyXnt": 0,
-    "sig": "2cZWqXiJiiMsHwh2MNmnmoB11snG4TYiSYUBZB5ivwrPJiZYfjQHHq5ktPq1QjvmYca4yyRBE5jCEjSeEZhhqQwN",
-    "at": "2026-12-07T10:13:32.456Z"
-   },
-   {
     "event": "start",
     "wallet": "4zGbuYScnzb4Xe4ffiyfjufvpr6W1AN8jQdTyJV7Ly1M",
     "pools": 160,
@@ -1693,9 +1678,16 @@
     "brainMult": 1,
     "sig": "665MwVZg18HWdYkqppttachgJrBZPkNX53WKXkF2gdujK1MpkMFypi6yY2EjNF3JVZxqxPNFK2iHmddin5Fig4ax",
     "at": "2026-12-10T02:43:06.476Z"
+   },
+   {
+    "event": "risk-brake",
+    "level": 0,
+    "from": 0.5,
+    "openDdPct": -30.1,
+    "at": "2026-12-10T05:51:24.815Z"
    }
   ],
-  "realised_xnt": -3.30073
+  "realised_xnt": -3.48573
  },
  "last_apply": "unchanged"
 }
