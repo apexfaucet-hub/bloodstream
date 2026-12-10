@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T20:35:03Z",
+ "at": "2026-12-10T21:05:04Z",
  "hl_account": {
   "address": "0x0BA8d43e0176324B5a6Ae68e64c37f64e734aE73",
   "account_value": 0.186101,
@@ -415,7 +415,7 @@
   "open": {
    "Fq4PGJgsHGu573k2PCujbo6PdYSTz7Ttc5riGHLdjPCC": {
     "mint": "WtzXxHGcCuHDsyXbCtrkKTZgGfV9WQMaojvTQGEfARt",
-    "tokRaw": 607538608398862,
+    "tokRaw": "502650151814046",
     "costLamports": 14712998164,
     "t": 1795505964160,
     "entry": 2.3691271966593164e-05,
@@ -440,7 +440,7 @@
    },
    "CJywFfsfgoo5GS4KeAtFfb1hqQbJuBRuTi3wD6tGP59u": {
     "mint": "6To4f6r9X3WFsLwWLFdj7ju8BNquzZwupVHUc8oS5pgP",
-    "tokRaw": 473653241,
+    "tokRaw": "357538120",
     "costLamports": 10277291257,
     "t": 1795506315902,
     "entry": 2.1419831431318033e-06,
@@ -540,7 +540,7 @@
    },
    "4sn8oCQWPikDxBkyRdd1S6bJ24oYjGF16aR7ZqCSXy4v": {
     "mint": "7SXmUpcBGSAwW5LmtzQVF9jHswZ7xzmdKqWa4nDgL3ER",
-    "tokRaw": 151021534240016,
+    "tokRaw": "151186596159158",
     "costLamports": 3892921729,
     "t": 1796665912817,
     "entry": 2.5963787808336174e-05,
@@ -565,20 +565,6 @@
    }
   },
   "last_trades": [
-   {
-    "event": "buy",
-    "pool": "CSE77Ueuo4SCYoBWC5ued82Mx3cNopYiXWRxiRDdgUsq",
-    "mint": "HJddVikgCAHCXnKdtAR9GCkMsZirhPXhUbvvBamLRioT",
-    "xnt": 4.625,
-    "dipPct": 62,
-    "price": 7.424803570637134e-06,
-    "tier": "deep",
-    "smartNetXnt": 0,
-    "score": 0.0082,
-    "brainMult": 1,
-    "sig": "4QcAwBJtKZoYe9ccwRjhFus74iWXfmEvwV7de9ydt3wCc2fApMALU99LUu9HaNKS3rHUXRa76GuPzXGX1n6mkbLZ",
-    "at": "2026-12-07T23:27:39.270Z"
-   },
    {
     "event": "exit-want",
     "why": "rug",
@@ -912,6 +898,32 @@
     "from": 0,
     "openDdPct": -19.6,
     "at": "2026-12-10T20:00:02.091Z"
+   },
+   {
+    "event": "start",
+    "wallet": "4zGbuYScnzb4Xe4ffiyfjufvpr6W1AN8jQdTyJV7Ly1M",
+    "pools": 158,
+    "probes": 108,
+    "smartWallets": 19,
+    "smartPools": 2,
+    "rule": {
+     "BUY_XNT": 5,
+     "MAX_POS": 160,
+     "RESERVE_XNT": 26.5,
+     "DIP_PCT": 7,
+     "TP_PCT": 8,
+     "SL_PCT": 100,
+     "MAX_HOLD_H": 720,
+     "sizeMult": 1.25,
+     "watchLimit": 1000,
+     "probeXnt": 6,
+     "maxNewBuys": 12,
+     "maxProbe": 120,
+     "deepPool": 0.025,
+     "deepCap": 0.1,
+     "recycleH": 2
+    },
+    "at": "2026-12-10T20:53:03.378Z"
    }
   ],
   "realised_xnt": -3.47898
