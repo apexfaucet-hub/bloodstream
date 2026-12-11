@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T13:35:05Z",
+ "at": "2026-12-11T14:05:02Z",
  "hl_account": {
   "address": "0x0BA8d43e0176324B5a6Ae68e64c37f64e734aE73",
   "account_value": 0.186101,
@@ -41,17 +41,6 @@
   }
  },
  "scalper_last_events": [
-  {
-   "event": "exit",
-   "coin": "LINK",
-   "why": "time-maker",
-   "entry": 11.427,
-   "exit": 11.4235,
-   "sz": 0.9,
-   "pnl_gross": -0.00315,
-   "held_s": 361,
-   "at": "2026-11-05T00:09:47Z"
-  },
   {
    "event": "entry-resting",
    "coin": "FARTCOIN",
@@ -369,6 +358,20 @@
     "lev": 4
    },
    "at": "2026-12-07T21:55:57Z"
+  },
+  {
+   "event": "start",
+   "coins": 39,
+   "floor": 2.5,
+   "rule": {
+    "z": 9.0,
+    "tp": 0.65,
+    "sl": 3.0,
+    "hold_s": 300.0,
+    "notional": 10.5,
+    "lev": 4
+   },
+   "at": "2026-12-11T13:57:25Z"
   }
  ],
  "scalper_params_now": {
@@ -490,24 +493,6 @@
    }
   },
   "last_trades": [
-   {
-    "event": "sell-skip",
-    "why": "quote under the full cost",
-    "at": "2026-12-11T10:48:59.783Z"
-   },
-   {
-    "event": "sell-skip",
-    "why": "quote under the full cost",
-    "at": "2026-12-11T10:49:08.458Z"
-   },
-   {
-    "event": "red-exit-hold",
-    "pool": "CJywFfsfgoo5GS4KeAtFfb1hqQbJuBRuTi3wD6tGP59u",
-    "why": "retry-wait",
-    "pnlPct": -27.65,
-    "floorLamports": null,
-    "at": "2026-12-11T10:49:18.754Z"
-   },
    {
     "event": "red-exit-want",
     "pool": "CJywFfsfgoo5GS4KeAtFfb1hqQbJuBRuTi3wD6tGP59u",
@@ -651,6 +636,48 @@
     "pnlPct": -35.5,
     "floorLamports": 130,
     "at": "2026-12-11T11:49:46.263Z"
+   },
+   {
+    "event": "start",
+    "wallet": "4zGbuYScnzb4Xe4ffiyfjufvpr6W1AN8jQdTyJV7Ly1M",
+    "pools": 156,
+    "probes": 115,
+    "smartWallets": 19,
+    "smartPools": 1,
+    "rule": {
+     "BUY_XNT": 5,
+     "MAX_POS": 160,
+     "RESERVE_XNT": 26.5,
+     "DIP_PCT": 7,
+     "TP_PCT": 8,
+     "SL_PCT": 100,
+     "MAX_HOLD_H": 720,
+     "sizeMult": 1.25,
+     "watchLimit": 1000,
+     "probeXnt": 6,
+     "maxNewBuys": 12,
+     "maxProbe": 120,
+     "deepPool": 0.025,
+     "deepCap": 0.1,
+     "recycleH": 2
+    },
+    "at": "2026-12-11T13:57:19.512Z"
+   },
+   {
+    "event": "red-exit-hold",
+    "pool": "CJywFfsfgoo5GS4KeAtFfb1hqQbJuBRuTi3wD6tGP59u",
+    "why": "under-floor",
+    "pnlPct": -35.5,
+    "floorLamports": 130,
+    "at": "2026-12-11T13:57:41.501Z"
+   },
+   {
+    "event": "red-exit-hold",
+    "pool": "CxfqsTnGQ6irNpFBEJwHWiepGh3WJTaLxEKSi5WBJieA",
+    "why": "under-floor",
+    "pnlPct": -60.45,
+    "floorLamports": 1263018948,
+    "at": "2026-12-11T13:57:41.581Z"
    }
   ],
   "realised_xnt": 0
