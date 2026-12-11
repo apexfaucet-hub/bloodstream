@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T07:35:03Z",
+ "at": "2026-12-11T08:05:02Z",
  "hl_account": {
   "address": "0x0BA8d43e0176324B5a6Ae68e64c37f64e734aE73",
   "account_value": 0.186101,
@@ -397,7 +397,7 @@
   ],
   "why": "Floor is $2.50. Size may rise when the account can margin it."
  },
- "money_desk": "MONEY DESK 2026-12-11\nOutside income: 24 h $0.187 (~0.16 EUR), 7 d $1.116 from 19 payers (10 new), 30 d $15.873\nTop products 7 d: trade-precheck-bundle $0.1 (1 payers), perp-alpha-bundle $0.1 (1 payers), token-deep-brief $0.1 (1 payers), smart-contract-audit-pro $0.1 (1 payers), api-pass-starter $0.1 (1 payers)\nCosts 7 d: spent outside $0, Arc faucet payouts $0.002 + gas $0.003. Net 7 d: $1.111\nBazaar ranks: token verdict not in top 20; base token verdict 1; decode transaction 8; web search not in top 20; honeypot check base not in top 20; token price not in top 20\nExperiment post-verdict: no payers before or after: did not move money, try a different lever\nExperiment relist-all-cdp: too few payers to judge (1 -> 2): leave it as it is, no undo, no repeat\nExperiment listing-text: too few payers to judge (1 -> 0): leave it as it is, no undo, no repeat\nExperiment base-price: no payers before or after: did not move money, try a different lever\nExperiment multichain-verdict: no payers before or after: did not move money, try a different lever\nExperiment payai-listing: too few payers to judge (3 -> 1): leave it as it is, no undo, no repeat\nExperiment chat-listing-words: too few payers to judge (1 -> 0): leave it as it is, no undo, no repeat\nExperiment new-tools-listing-words: no payers before or after: did not move money, try a different lever\nExperiment prediction-tools: no payers before or after: did not move money, try a different lever\nExperiment rwa-tools: no payers before or after: did not move money, try a different lever\nExperiment web-listing-words: MORE payers after (6 -> 10): keep, try the same move elsewhere\nExperiment prediction-names-fit-32: no payers before or after: did not move money, try a different lever\nExperiment gas-refill-target-045: no payers before or after: did not move money, try a different lever\nExperiment funding-gap: no payers before or after: did not move money, try a different lever\nExperiment funding-gap-premium: too few payers to judge (0 -> 1): leave it as it is, no undo, no repeat\nExperiment token-safety-words: too few payers to judge (1 -> 0): leave it as it is, no undo, no repeat\nExperiment named-the-unnamed-6: too few payers to judge (1 -> 0): leave it as it is, no undo, no repeat\nExperiment email-listing-words: too few payers to judge (1 -> 1): leave it as it is, no undo, no repeat\nExperiment bazaar-seo-2026-11-13: too few payers to judge (1 -> 0): leave it as it is, no undo, no repeat\nExperiment defi-dex-suite-2026-11-14: no payers before or after: did not move money, try a different lever\nExperiment html-markdown-seo-2026-11-14: too few payers to judge (3 -> 4): leave it as it is, no undo, no repeat\nExperiment hl-sol-trend-dip-2026-11-14: no payers before or after: did not move money, try a different lever\nExperiment money-door-2026-12-07: running (judge on 2026-12-14)\nExperiment domain-check-price-2x-2026-12-08: running (judge on 2026-12-15)\nExperiment pool-family-price-2x-2026-12-08: running (judge on 2026-1",
+ "money_desk": "MONEY DESK 2026-12-11\nOutside income: 24 h $0.652 (~0.56 EUR), 7 d $1.562 from 17 payers (9 new), 30 d $16.332\nTop products 7 d: micro-bridge $0.32 (1 payers), gas-drop $0.2 (2 payers), trade-precheck-bundle $0.1 (1 payers), perp-alpha-bundle $0.1 (1 payers), token-deep-brief $0.1 (1 payers)\nCosts 7 d: spent outside $0, Arc faucet payouts $0.002 + gas $0.003. Net 7 d: $1.557\nBazaar ranks: token verdict not in top 20; base token verdict 1; decode transaction 8; web search not in top 20; honeypot check base not in top 20; token price not in top 20\nExperiment post-verdict: no payers before or after: did not move money, try a different lever\nExperiment relist-all-cdp: too few payers to judge (1 -> 2): leave it as it is, no undo, no repeat\nExperiment listing-text: too few payers to judge (1 -> 0): leave it as it is, no undo, no repeat\nExperiment base-price: no payers before or after: did not move money, try a different lever\nExperiment multichain-verdict: no payers before or after: did not move money, try a different lever\nExperiment payai-listing: too few payers to judge (3 -> 1): leave it as it is, no undo, no repeat\nExperiment chat-listing-words: too few payers to judge (1 -> 0): leave it as it is, no undo, no repeat\nExperiment new-tools-listing-words: no payers before or after: did not move money, try a different lever\nExperiment prediction-tools: no payers before or after: did not move money, try a different lever\nExperiment rwa-tools: no payers before or after: did not move money, try a different lever\nExperiment web-listing-words: MORE payers after (6 -> 10): keep, try the same move elsewhere\nExperiment prediction-names-fit-32: no payers before or after: did not move money, try a different lever\nExperiment gas-refill-target-045: no payers before or after: did not move money, try a different lever\nExperiment funding-gap: no payers before or after: did not move money, try a different lever\nExperiment funding-gap-premium: too few payers to judge (0 -> 1): leave it as it is, no undo, no repeat\nExperiment token-safety-words: too few payers to judge (1 -> 0): leave it as it is, no undo, no repeat\nExperiment named-the-unnamed-6: too few payers to judge (1 -> 0): leave it as it is, no undo, no repeat\nExperiment email-listing-words: too few payers to judge (1 -> 1): leave it as it is, no undo, no repeat\nExperiment bazaar-seo-2026-11-13: too few payers to judge (1 -> 0): leave it as it is, no undo, no repeat\nExperiment defi-dex-suite-2026-11-14: no payers before or after: did not move money, try a different lever\nExperiment html-markdown-seo-2026-11-14: too few payers to judge (3 -> 4): leave it as it is, no undo, no repeat\nExperiment hl-sol-trend-dip-2026-11-14: no payers before or after: did not move money, try a different lever\nExperiment money-door-2026-12-07: running (judge on 2026-12-14)\nExperiment domain-check-price-2x-2026-12-08: running (judge on 2026-12-15)\nExperiment pool-family-price-2x-2026-12-08: running (judge on 2026-12-15)\nTrading 24 h, ",
  "x1_dip_trader": {
   "open": {
    "Fq4PGJgsHGu573k2PCujbo6PdYSTz7Ttc5riGHLdjPCC": {
@@ -435,8 +435,8 @@
    },
    "CJywFfsfgoo5GS4KeAtFfb1hqQbJuBRuTi3wD6tGP59u": {
     "mint": "6To4f6r9X3WFsLwWLFdj7ju8BNquzZwupVHUc8oS5pgP",
-    "tokRaw": 2765,
-    "costLamports": 79478,
+    "tokRaw": 1356,
+    "costLamports": 38976,
     "t": 1795506315902,
     "entry": 2.1419831431318033e-06,
     "sig": "5Rw6QYJFcoMGHkiCNoQDv2nWZ2RaVMkKuTidg2SUPLYuh5tCDvuFvuuTceGskx4asxyNEhfJihmdbm9mdfQwVguZ",
@@ -458,9 +458,9 @@
      "gap": 0.053
     },
     "redExit": {
-     "at": 1796974347333,
-     "tries": 33,
-     "soldRaw": 357535355
+     "at": 1796976156985,
+     "tries": 35,
+     "soldRaw": 357536764
     }
    },
    "CxfqsTnGQ6irNpFBEJwHWiepGh3WJTaLxEKSi5WBJieA": {
@@ -490,8 +490,8 @@
    },
    "4sn8oCQWPikDxBkyRdd1S6bJ24oYjGF16aR7ZqCSXy4v": {
     "mint": "7SXmUpcBGSAwW5LmtzQVF9jHswZ7xzmdKqWa4nDgL3ER",
-    "tokRaw": 1168822627,
-    "costLamports": 30095,
+    "tokRaw": 572723088,
+    "costLamports": 14746,
     "t": 1796665912817,
     "entry": 2.5963787808336174e-05,
     "sig": "4xxPpKRNPtEZpfQL2RG8aQQxx26U1zJJ7va6mXZnV6M4tyr1234zg2QVSxWfeNGAPoJhCrgxSW1iaMq1rCyvuoq5",
@@ -513,148 +513,16 @@
      "gap": 0.3001
     },
     "redExit": {
-     "at": 1796974347333,
-     "tries": 33,
-     "soldRaw": 151185427336531
-    }
+     "at": 1796976156985,
+     "tries": 35,
+     "soldRaw": 151186023436070
+    },
+    "tpArmed": true,
+    "tpPeakPnl": 10.952122609521231,
+    "tpPeakAt": 1796976167024
    }
   },
   "last_trades": [
-   {
-    "event": "red-exit-want",
-    "pool": "4sn8oCQWPikDxBkyRdd1S6bJ24oYjGF16aR7ZqCSXy4v",
-    "sellRaw": "715605689",
-    "bagRaw": "2385352298",
-    "pnlPct": -27.98,
-    "at": "2026-12-11T07:17:22.501Z"
-   },
-   {
-    "event": "red-exit",
-    "pool": "4sn8oCQWPikDxBkyRdd1S6bJ24oYjGF16aR7ZqCSXy4v",
-    "mint": "7SXmUpcBGSAwW5LmtzQVF9jHswZ7xzmdKqWa4nDgL3ER",
-    "soldRaw": "715605689",
-    "leftRaw": "1669746609",
-    "costLeft": 4.2993e-05,
-    "xntBack": 1.327e-05,
-    "pnlPct": -27.98,
-    "tries": 32,
-    "sig": "3ukGfxPoTyGz5P4NpRydWf4xpPNv8CfATy7bxd7annkmfc3Ked4QxCpa2U2wDWEgs9eHW2tiKPJdFzkoeyqU35qY",
-    "at": "2026-12-11T07:17:23.016Z"
-   },
-   {
-    "event": "red-exit-want",
-    "pool": "CJywFfsfgoo5GS4KeAtFfb1hqQbJuBRuTi3wD6tGP59u",
-    "sellRaw": "1692",
-    "bagRaw": "5642",
-    "pnlPct": -25.34,
-    "at": "2026-12-11T07:17:23.697Z"
-   },
-   {
-    "event": "red-exit",
-    "pool": "CJywFfsfgoo5GS4KeAtFfb1hqQbJuBRuTi3wD6tGP59u",
-    "mint": "6To4f6r9X3WFsLwWLFdj7ju8BNquzZwupVHUc8oS5pgP",
-    "soldRaw": "1692",
-    "leftRaw": "3950",
-    "costLeft": 0.00011354,
-    "xntBack": 3.6309e-05,
-    "pnlPct": -25.34,
-    "tries": 32,
-    "sig": "52Rv8vJkVU6oBfVbjQthAcYxo9X3N9XpMKdN67LXqKdE77XEcqdieKgBhqgKVGhm4Ajd7HS4MHjmko4QNYagyTdp",
-    "at": "2026-12-11T07:17:24.096Z"
-   },
-   {
-    "event": "sell-skip",
-    "why": "quote under the full cost",
-    "at": "2026-12-11T07:17:36.286Z"
-   },
-   {
-    "event": "sell-skip",
-    "why": "quote under the full cost",
-    "at": "2026-12-11T07:17:36.469Z"
-   },
-   {
-    "event": "sell-skip",
-    "why": "quote under the full cost",
-    "at": "2026-12-11T07:17:42.623Z"
-   },
-   {
-    "event": "sell-skip",
-    "why": "quote under the full cost",
-    "at": "2026-12-11T07:17:42.947Z"
-   },
-   {
-    "event": "red-exit-hold",
-    "pool": "4sn8oCQWPikDxBkyRdd1S6bJ24oYjGF16aR7ZqCSXy4v",
-    "why": "retry-wait",
-    "pnlPct": -27.98,
-    "floorLamports": null,
-    "at": "2026-12-11T07:17:56.781Z"
-   },
-   {
-    "event": "red-exit-hold",
-    "pool": "CJywFfsfgoo5GS4KeAtFfb1hqQbJuBRuTi3wD6tGP59u",
-    "why": "retry-wait",
-    "pnlPct": -25.35,
-    "floorLamports": null,
-    "at": "2026-12-11T07:17:56.821Z"
-   },
-   {
-    "event": "red-exit-want",
-    "pool": "CJywFfsfgoo5GS4KeAtFfb1hqQbJuBRuTi3wD6tGP59u",
-    "sellRaw": "1185",
-    "bagRaw": "3950",
-    "pnlPct": -25.35,
-    "at": "2026-12-11T07:32:29.090Z"
-   },
-   {
-    "event": "red-exit",
-    "pool": "CJywFfsfgoo5GS4KeAtFfb1hqQbJuBRuTi3wD6tGP59u",
-    "mint": "6To4f6r9X3WFsLwWLFdj7ju8BNquzZwupVHUc8oS5pgP",
-    "soldRaw": "1185",
-    "leftRaw": "2765",
-    "costLeft": 7.9478e-05,
-    "xntBack": 2.5418e-05,
-    "pnlPct": -25.35,
-    "tries": 33,
-    "sig": "369raD5qph74PFdyFF2PN1XBbgQuHJYR5foqZsHodKbwhvmUYkoN1zh74Lt8EQbUbmRszB5uZfF6k4ujqeSPBy74",
-    "at": "2026-12-11T07:32:29.742Z"
-   },
-   {
-    "event": "red-exit-want",
-    "pool": "4sn8oCQWPikDxBkyRdd1S6bJ24oYjGF16aR7ZqCSXy4v",
-    "sellRaw": "500923982",
-    "bagRaw": "1669746609",
-    "pnlPct": -27.98,
-    "at": "2026-12-11T07:32:30.398Z"
-   },
-   {
-    "event": "red-exit",
-    "pool": "4sn8oCQWPikDxBkyRdd1S6bJ24oYjGF16aR7ZqCSXy4v",
-    "mint": "7SXmUpcBGSAwW5LmtzQVF9jHswZ7xzmdKqWa4nDgL3ER",
-    "soldRaw": "500923982",
-    "leftRaw": "1168822627",
-    "costLeft": 3.0095e-05,
-    "xntBack": 9.289e-06,
-    "pnlPct": -27.98,
-    "tries": 33,
-    "sig": "5dYVRruibKYHWcGTC5AG7eWf7Uz3qxYJ81oHg5nPd6V3ezymWMSpGHLTChiTKxjXGuDyoZzeiDEtZkh2j9W2JW1U",
-    "at": "2026-12-11T07:32:30.844Z"
-   },
-   {
-    "event": "sell-skip",
-    "why": "quote under the full cost",
-    "at": "2026-12-11T07:32:38.854Z"
-   },
-   {
-    "event": "sell-skip",
-    "why": "quote under the full cost",
-    "at": "2026-12-11T07:32:39.024Z"
-   },
-   {
-    "event": "sell-skip",
-    "why": "quote under the full cost",
-    "at": "2026-12-11T07:32:47.974Z"
-   },
    {
     "event": "sell-skip",
     "why": "quote under the full cost",
@@ -675,6 +543,144 @@
     "pnlPct": -27.98,
     "floorLamports": null,
     "at": "2026-12-11T07:32:57.972Z"
+   },
+   {
+    "event": "red-exit-want",
+    "pool": "CJywFfsfgoo5GS4KeAtFfb1hqQbJuBRuTi3wD6tGP59u",
+    "sellRaw": "829",
+    "bagRaw": "2765",
+    "pnlPct": -25.34,
+    "at": "2026-12-11T07:47:32.529Z"
+   },
+   {
+    "event": "red-exit",
+    "pool": "CJywFfsfgoo5GS4KeAtFfb1hqQbJuBRuTi3wD6tGP59u",
+    "mint": "6To4f6r9X3WFsLwWLFdj7ju8BNquzZwupVHUc8oS5pgP",
+    "soldRaw": "829",
+    "leftRaw": "1936",
+    "costLeft": 5.5648e-05,
+    "xntBack": 1.7778e-05,
+    "pnlPct": -25.34,
+    "tries": 34,
+    "sig": "4m3Xe7sQikmvizCGRsggL3B8iMQ6q2Jia81ge1YMohbzVLo8NVLmwj4T61cGNzfNoKi3D5QwJ29zqVVKQUugHU7m",
+    "at": "2026-12-11T07:47:33.037Z"
+   },
+   {
+    "event": "red-exit-want",
+    "pool": "4sn8oCQWPikDxBkyRdd1S6bJ24oYjGF16aR7ZqCSXy4v",
+    "sellRaw": "350646788",
+    "bagRaw": "1168822627",
+    "pnlPct": -27.98,
+    "at": "2026-12-11T07:47:33.537Z"
+   },
+   {
+    "event": "red-exit",
+    "pool": "4sn8oCQWPikDxBkyRdd1S6bJ24oYjGF16aR7ZqCSXy4v",
+    "mint": "7SXmUpcBGSAwW5LmtzQVF9jHswZ7xzmdKqWa4nDgL3ER",
+    "soldRaw": "350646788",
+    "leftRaw": "818175839",
+    "costLeft": 2.1066e-05,
+    "xntBack": 6.502e-06,
+    "pnlPct": -27.98,
+    "tries": 34,
+    "sig": "31THhMJq4haid3QF39JiSS65fYwifvYwoAgP52WKFprFmVnxBMnpDKpVphtWLePLVVRtNuem7zQFEtwKHZaHBKwT",
+    "at": "2026-12-11T07:47:34.134Z"
+   },
+   {
+    "event": "sell-skip",
+    "why": "quote under the full cost",
+    "at": "2026-12-11T07:47:42.663Z"
+   },
+   {
+    "event": "sell-skip",
+    "why": "quote under the full cost",
+    "at": "2026-12-11T07:47:42.761Z"
+   },
+   {
+    "event": "sell-skip",
+    "why": "quote under the full cost",
+    "at": "2026-12-11T07:47:52.676Z"
+   },
+   {
+    "event": "sell-skip",
+    "why": "quote under the full cost",
+    "at": "2026-12-11T07:47:52.762Z"
+   },
+   {
+    "event": "red-exit-hold",
+    "pool": "CJywFfsfgoo5GS4KeAtFfb1hqQbJuBRuTi3wD6tGP59u",
+    "why": "retry-wait",
+    "pnlPct": -25.35,
+    "floorLamports": null,
+    "at": "2026-12-11T07:48:03.258Z"
+   },
+   {
+    "event": "red-exit-hold",
+    "pool": "4sn8oCQWPikDxBkyRdd1S6bJ24oYjGF16aR7ZqCSXy4v",
+    "why": "retry-wait",
+    "pnlPct": -27.98,
+    "floorLamports": null,
+    "at": "2026-12-11T07:48:03.286Z"
+   },
+   {
+    "event": "red-exit-want",
+    "pool": "CJywFfsfgoo5GS4KeAtFfb1hqQbJuBRuTi3wD6tGP59u",
+    "sellRaw": "580",
+    "bagRaw": "1936",
+    "pnlPct": -25.35,
+    "at": "2026-12-11T08:02:39.552Z"
+   },
+   {
+    "event": "red-exit",
+    "pool": "CJywFfsfgoo5GS4KeAtFfb1hqQbJuBRuTi3wD6tGP59u",
+    "mint": "6To4f6r9X3WFsLwWLFdj7ju8BNquzZwupVHUc8oS5pgP",
+    "soldRaw": "580",
+    "leftRaw": "1356",
+    "costLeft": 3.8976e-05,
+    "xntBack": 1.244e-05,
+    "pnlPct": -25.35,
+    "tries": 35,
+    "sig": "5i9JEAmcbbj8wo9JhTBh239Wx3t7q5EpGaX75mMzMzA1Pn7tjGFHhKNf169RDDXAy9MzYgLfg6duntPHUgu6SbZC",
+    "at": "2026-12-11T08:02:39.965Z"
+   },
+   {
+    "event": "red-exit-want",
+    "pool": "4sn8oCQWPikDxBkyRdd1S6bJ24oYjGF16aR7ZqCSXy4v",
+    "sellRaw": "245452751",
+    "bagRaw": "818175839",
+    "pnlPct": -22.33,
+    "at": "2026-12-11T08:02:40.419Z"
+   },
+   {
+    "event": "red-exit",
+    "pool": "4sn8oCQWPikDxBkyRdd1S6bJ24oYjGF16aR7ZqCSXy4v",
+    "mint": "7SXmUpcBGSAwW5LmtzQVF9jHswZ7xzmdKqWa4nDgL3ER",
+    "soldRaw": "245452751",
+    "leftRaw": "572723088",
+    "costLeft": 1.4746e-05,
+    "xntBack": 4.908e-06,
+    "pnlPct": -22.33,
+    "tries": 35,
+    "sig": "3ruzqBUrshCBUkxwkkrExdsSUqRKGtK8Q9FfqJmfJJJLi7v2hzPXoP9Sj2epf3YyUGbjmeiAZhfRJv5qdrUyZ4EJ",
+    "at": "2026-12-11T08:02:40.651Z"
+   },
+   {
+    "event": "sell-skip",
+    "why": "quote under the full cost",
+    "at": "2026-12-11T08:02:47.659Z"
+   },
+   {
+    "event": "sell-skip",
+    "why": "quote under the full cost",
+    "at": "2026-12-11T08:02:57.366Z"
+   },
+   {
+    "event": "red-exit-hold",
+    "pool": "CJywFfsfgoo5GS4KeAtFfb1hqQbJuBRuTi3wD6tGP59u",
+    "why": "retry-wait",
+    "pnlPct": -25.34,
+    "floorLamports": null,
+    "at": "2026-12-11T08:03:07.970Z"
    }
   ],
   "realised_xnt": 0
