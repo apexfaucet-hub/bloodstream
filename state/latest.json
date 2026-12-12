@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T23:35:02Z",
+ "at": "2026-12-12T00:05:03Z",
  "hl_account": {
   "address": "0x0BA8d43e0176324B5a6Ae68e64c37f64e734aE73",
   "account_value": 0.186101,
@@ -41,15 +41,6 @@
   }
  },
  "scalper_last_events": [
-  {
-   "event": "entry-resting",
-   "coin": "FARTCOIN",
-   "side": "short",
-   "px": 0.12436,
-   "sz": 84.5,
-   "lev": 4,
-   "at": "2026-11-05T00:11:18Z"
-  },
   {
    "event": "entry-resting",
    "coin": "RUNE",
@@ -372,6 +363,20 @@
     "lev": 4
    },
    "at": "2026-12-11T13:57:25Z"
+  },
+  {
+   "event": "start",
+   "coins": 39,
+   "floor": 2.5,
+   "rule": {
+    "z": 9.0,
+    "tp": 0.65,
+    "sl": 3.0,
+    "hold_s": 300.0,
+    "notional": 10.5,
+    "lev": 4
+   },
+   "at": "2026-12-12T00:00:46Z"
   }
  ],
  "scalper_params_now": {
@@ -493,32 +498,6 @@
    }
   },
   "last_trades": [
-   {
-    "event": "red-exit-want",
-    "pool": "CJywFfsfgoo5GS4KeAtFfb1hqQbJuBRuTi3wD6tGP59u",
-    "sellRaw": "8",
-    "bagRaw": "28",
-    "pnlPct": -27.65,
-    "at": "2026-12-11T11:04:03.805Z"
-   },
-   {
-    "event": "red-exit",
-    "pool": "CJywFfsfgoo5GS4KeAtFfb1hqQbJuBRuTi3wD6tGP59u",
-    "mint": "6To4f6r9X3WFsLwWLFdj7ju8BNquzZwupVHUc8oS5pgP",
-    "soldRaw": "8",
-    "leftRaw": "20",
-    "costLeft": 5.73e-07,
-    "xntBack": 1.5e-07,
-    "pnlPct": -27.65,
-    "tries": 47,
-    "sig": "aqW5RbZ9nV4ZLEbumZYKrzEinWAgEPBSWStvXyr4AK8bK9VW5a72brticsD9391VU7BMkYP7kyFMueNkYxCEBw9",
-    "at": "2026-12-11T11:04:04.704Z"
-   },
-   {
-    "event": "sell-skip",
-    "why": "quote under the full cost",
-    "at": "2026-12-11T11:04:11.183Z"
-   },
    {
     "event": "sell-skip",
     "why": "quote under the full cost",
@@ -678,6 +657,48 @@
     "pnlPct": -60.45,
     "floorLamports": 1263018948,
     "at": "2026-12-11T13:57:41.581Z"
+   },
+   {
+    "event": "start",
+    "wallet": "4zGbuYScnzb4Xe4ffiyfjufvpr6W1AN8jQdTyJV7Ly1M",
+    "pools": 156,
+    "probes": 120,
+    "smartWallets": 20,
+    "smartPools": 2,
+    "rule": {
+     "BUY_XNT": 5,
+     "MAX_POS": 160,
+     "RESERVE_XNT": 26.5,
+     "DIP_PCT": 7,
+     "TP_PCT": 8,
+     "SL_PCT": 100,
+     "MAX_HOLD_H": 720,
+     "sizeMult": 1.25,
+     "watchLimit": 1000,
+     "probeXnt": 6,
+     "maxNewBuys": 12,
+     "maxProbe": 120,
+     "deepPool": 0.025,
+     "deepCap": 0.1,
+     "recycleH": 2
+    },
+    "at": "2026-12-12T00:00:31.619Z"
+   },
+   {
+    "event": "red-exit-hold",
+    "pool": "CJywFfsfgoo5GS4KeAtFfb1hqQbJuBRuTi3wD6tGP59u",
+    "why": "under-floor",
+    "pnlPct": -35.5,
+    "floorLamports": 130,
+    "at": "2026-12-12T00:00:50.273Z"
+   },
+   {
+    "event": "red-exit-hold",
+    "pool": "CxfqsTnGQ6irNpFBEJwHWiepGh3WJTaLxEKSi5WBJieA",
+    "why": "under-floor",
+    "pnlPct": -60.45,
+    "floorLamports": 1263018948,
+    "at": "2026-12-12T00:00:50.334Z"
    }
   ],
   "realised_xnt": 0
