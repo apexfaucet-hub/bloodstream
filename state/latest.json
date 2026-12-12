@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T19:05:04Z",
+ "at": "2026-12-12T19:35:03Z",
  "hl_account": {
   "address": "0x0BA8d43e0176324B5a6Ae68e64c37f64e734aE73",
   "account_value": 0.186101,
@@ -466,29 +466,6 @@
   },
   "last_trades": [
    {
-    "event": "red-exit",
-    "pool": "CJywFfsfgoo5GS4KeAtFfb1hqQbJuBRuTi3wD6tGP59u",
-    "mint": "6To4f6r9X3WFsLwWLFdj7ju8BNquzZwupVHUc8oS5pgP",
-    "soldRaw": "6",
-    "leftRaw": "14",
-    "costLeft": 4.01e-07,
-    "xntBack": 1.07e-07,
-    "pnlPct": -28.8,
-    "tries": 48,
-    "sig": "4dEEvgEwxVy4mVkXEtkLvKvSSqCqLVsPX5BUJpubbyzy6CaZpPzZkmRtA7W5HPikX3XzKhFFz39pZxwJn12EzrnN",
-    "at": "2026-12-11T11:19:06.253Z"
-   },
-   {
-    "event": "sell-skip",
-    "why": "quote under the full cost",
-    "at": "2026-12-11T11:19:15.702Z"
-   },
-   {
-    "event": "sell-skip",
-    "why": "quote under the full cost",
-    "at": "2026-12-11T11:19:26.548Z"
-   },
-   {
     "event": "red-exit-hold",
     "pool": "CJywFfsfgoo5GS4KeAtFfb1hqQbJuBRuTi3wD6tGP59u",
     "why": "retry-wait",
@@ -675,6 +652,48 @@
     "from": 0.5,
     "openDdPct": -60.5,
     "at": "2026-12-12T10:49:45.771Z"
+   },
+   {
+    "event": "start",
+    "wallet": "4zGbuYScnzb4Xe4ffiyfjufvpr6W1AN8jQdTyJV7Ly1M",
+    "pools": 164,
+    "probes": 115,
+    "smartWallets": 20,
+    "smartPools": 2,
+    "rule": {
+     "BUY_XNT": 5,
+     "MAX_POS": 160,
+     "RESERVE_XNT": 26.5,
+     "DIP_PCT": 7,
+     "TP_PCT": 8,
+     "SL_PCT": 100,
+     "MAX_HOLD_H": 720,
+     "sizeMult": 1.25,
+     "watchLimit": 1000,
+     "probeXnt": 6,
+     "maxNewBuys": 12,
+     "maxProbe": 120,
+     "deepPool": 0.025,
+     "deepCap": 0.1,
+     "recycleH": 2
+    },
+    "at": "2026-12-12T19:15:47.924Z"
+   },
+   {
+    "event": "red-exit-hold",
+    "pool": "CJywFfsfgoo5GS4KeAtFfb1hqQbJuBRuTi3wD6tGP59u",
+    "why": "under-floor",
+    "pnlPct": -35.5,
+    "floorLamports": 130,
+    "at": "2026-12-12T19:16:05.153Z"
+   },
+   {
+    "event": "red-exit-hold",
+    "pool": "CxfqsTnGQ6irNpFBEJwHWiepGh3WJTaLxEKSi5WBJieA",
+    "why": "under-floor",
+    "pnlPct": -60.45,
+    "floorLamports": 1263018948,
+    "at": "2026-12-12T19:16:05.175Z"
    }
   ],
   "realised_xnt": -1.97404
