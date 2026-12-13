@@ -1,5 +1,5 @@
 {
- "at": "2026-12-13T02:05:02Z",
+ "at": "2026-12-13T02:35:01Z",
  "hl_account": {
   "address": "0x0BA8d43e0176324B5a6Ae68e64c37f64e734aE73",
   "account_value": 0.186101,
@@ -756,8 +756,8 @@
    },
    "DY9uWCwiue23mmq14G2YVYWyXHSYn8ZjSvYJ36CAvmq1": {
     "mint": "4o4UheANLdqF4gSV4zWTbCTCercQNSaTm6nVcDetzPb2",
-    "tokRaw": 241135020521,
-    "costLamports": 1317668800,
+    "tokRaw": 118156160056,
+    "costLamports": 645657712,
     "t": 1795725636369,
     "entry": 0.0052685252175817265,
     "sig": "5CW2TwPjN635KC2v5HGhqvs1dpcbN6hvgSef3Fj3qZuTNv5G6papL5mv4PzXcL9nf6pgihoFzZpaHAaQX33XdL5y",
@@ -767,9 +767,9 @@
     "dipPct": 12.81,
     "restoredFromWriteoffAt": "2026-12-13T00:29:47.908Z",
     "redExit": {
-     "at": 1797127224183,
-     "tries": 7,
-     "soldRaw": 2686884773462
+     "at": 1797129034334,
+     "tries": 9,
+     "soldRaw": 2809863633927
     }
    },
    "bTUYadJ9HxnRTjiygwPX6Z1tfpwarhbgnU4EbUQoydB": {
@@ -834,8 +834,8 @@
    },
    "9Yef5bCLr2N2ad6YhiAhU3yE2DAcs9TvaAwuXNELYM9b": {
     "mint": "7FsciYm7uhctq2qti5LRGJY7ZdnbyiEhGqVqE2tAtcYb",
-    "tokRaw": 94650282923675,
-    "costLamports": 329417200,
+    "tokRaw": 46378638632602,
+    "costLamports": 161414428,
     "t": 1796039821270,
     "entry": 3.4527788541836757e-06,
     "sig": "5TmQ96HzSXoRRvdrTsdg5B1fkxBgrvn6zxXj1us6igzzHhz9CsyM9PKgcgB2dxKU2vRdoVKJ8417sDDnDcBLg42Q",
@@ -845,9 +845,9 @@
     "dipPct": 11.59,
     "restoredFromWriteoffAt": "2026-12-13T00:29:47.908Z",
     "redExit": {
-     "at": 1797127224183,
-     "tries": 7,
-     "soldRaw": 1054655617602142
+     "at": 1797129034334,
+     "tries": 9,
+     "soldRaw": 1102927261893215
     }
    },
    "Cd9hBXZSFyLJsAb91Z7Vrw2P6zETDRRQdBcCGJ3KJxPR": {
@@ -999,8 +999,8 @@
    },
    "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX": {
     "mint": "5danUCPZtqG3RvhAp6a4Pnr1zA6bQLmyD6oaJ9QEyDW4",
-    "tokRaw": 100009554652625,
-    "costLamports": 411771500,
+    "tokRaw": 49004681779787,
+    "costLamports": 201768035,
     "t": 1796642615939,
     "entry": 4.083253069540258e-06,
     "sig": "5ty57B9QNcsW5UapqtYQMYCwbs7VdERNEQd3tvNvWvp3kf815cDKbATSLkQJDB3q9z2TP16NAYhjC5McdKu74TC8",
@@ -1010,152 +1010,37 @@
     "dipPct": 26.3,
     "restoredFromWriteoffAt": "2026-12-13T00:29:47.908Z",
     "redExit": {
-     "at": 1797127224183,
-     "tries": 7,
-     "soldRaw": 1114372143116932
+     "at": 1797129034334,
+     "tries": 9,
+     "soldRaw": 1165377015989770
     }
    }
   },
   "last_trades": [
    {
-    "event": "red-exit-hold",
-    "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
-    "why": "retry-wait",
-    "pnlPct": -5.75,
-    "floorLamports": null,
-    "at": "2026-12-13T01:45:31.454Z"
+    "event": "sell-skip",
+    "why": "quote under the full cost",
+    "at": "2026-12-13T02:15:39.468Z"
    },
    {
     "event": "sell-skip",
     "why": "quote under the full cost",
-    "at": "2026-12-13T01:45:40.823Z"
+    "at": "2026-12-13T02:15:49.602Z"
    },
    {
     "event": "sell-skip",
     "why": "quote under the full cost",
-    "at": "2026-12-13T01:45:50.441Z"
+    "at": "2026-12-13T02:15:59.723Z"
    },
    {
     "event": "sell-skip",
     "why": "quote under the full cost",
-    "at": "2026-12-13T01:46:00.571Z"
+    "at": "2026-12-13T02:16:09.527Z"
    },
    {
     "event": "sell-skip",
     "why": "quote under the full cost",
-    "at": "2026-12-13T01:46:10.551Z"
-   },
-   {
-    "event": "red-exit-hold",
-    "pool": "9Yef5bCLr2N2ad6YhiAhU3yE2DAcs9TvaAwuXNELYM9b",
-    "why": "retry-wait",
-    "pnlPct": -27.24,
-    "floorLamports": null,
-    "at": "2026-12-13T01:46:20.531Z"
-   },
-   {
-    "event": "red-exit-want",
-    "pool": "DY9uWCwiue23mmq14G2YVYWyXHSYn8ZjSvYJ36CAvmq1",
-    "sellRaw": "103343580223",
-    "bagRaw": "344478600744",
-    "pnlPct": -31.17,
-    "at": "2026-12-13T02:00:24.674Z"
-   },
-   {
-    "event": "red-exit",
-    "pool": "DY9uWCwiue23mmq14G2YVYWyXHSYn8ZjSvYJ36CAvmq1",
-    "mint": "4o4UheANLdqF4gSV4zWTbCTCercQNSaTm6nVcDetzPb2",
-    "soldRaw": "103343580223",
-    "leftRaw": "241135020521",
-    "costLeft": 1.3176688,
-    "xntBack": 0.389466422,
-    "pnlPct": -31.17,
-    "tries": 7,
-    "sig": "4UDnh3CF3jzxVbZ9XUmzYLGt1GUF9ijxc35Rv4yQ5U93LwZ1e8aPT2kD2hCqLQNqBtmgGB8tV9iu8CVuXiKK7An4",
-    "at": "2026-12-13T02:00:25.403Z"
-   },
-   {
-    "event": "red-exit-want",
-    "pool": "9Yef5bCLr2N2ad6YhiAhU3yE2DAcs9TvaAwuXNELYM9b",
-    "sellRaw": "40564406967288",
-    "bagRaw": "135214689890963",
-    "pnlPct": -27.24,
-    "at": "2026-12-13T02:00:25.894Z"
-   },
-   {
-    "event": "red-exit",
-    "pool": "9Yef5bCLr2N2ad6YhiAhU3yE2DAcs9TvaAwuXNELYM9b",
-    "mint": "7FsciYm7uhctq2qti5LRGJY7ZdnbyiEhGqVqE2tAtcYb",
-    "soldRaw": "40564406967288",
-    "leftRaw": "94650282923675",
-    "costLeft": 0.3294172,
-    "xntBack": 0.10274871,
-    "pnlPct": -27.24,
-    "tries": 7,
-    "sig": "2vMrvRVcsKeEBHgAEYAdoqq52r64MyoEA45isZWUk8fV1ehaHP16Ae2a1RZrPjiPRgLgocsHk35NUTn9oMeeHsA6",
-    "at": "2026-12-13T02:00:26.440Z"
-   },
-   {
-    "event": "red-exit-want",
-    "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
-    "sellRaw": "42861237708267",
-    "bagRaw": "142870792360892",
-    "pnlPct": -34.01,
-    "at": "2026-12-13T02:00:28.054Z"
-   },
-   {
-    "event": "red-exit",
-    "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
-    "mint": "5danUCPZtqG3RvhAp6a4Pnr1zA6bQLmyD6oaJ9QEyDW4",
-    "soldRaw": "42861237708267",
-    "leftRaw": "100009554652625",
-    "costLeft": 0.4117715,
-    "xntBack": 0.116503538,
-    "pnlPct": -34.01,
-    "tries": 7,
-    "sig": "aP1xumRZAWGWNLbEMdXqk3XC6EDMNE4KxuMxFngiJiGeFPmGLJXANeGgu6GgNxPfGMSG1gyAttR3nCA5JiW1LCs",
-    "at": "2026-12-13T02:00:28.360Z"
-   },
-   {
-    "event": "red-exit-hold",
-    "pool": "DY9uWCwiue23mmq14G2YVYWyXHSYn8ZjSvYJ36CAvmq1",
-    "why": "retry-wait",
-    "pnlPct": -1.74,
-    "floorLamports": null,
-    "at": "2026-12-13T02:00:34.491Z"
-   },
-   {
-    "event": "sell-skip",
-    "why": "quote under the full cost",
-    "at": "2026-12-13T02:00:34.564Z"
-   },
-   {
-    "event": "red-exit-hold",
-    "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
-    "why": "retry-wait",
-    "pnlPct": -5.75,
-    "floorLamports": null,
-    "at": "2026-12-13T02:00:35.447Z"
-   },
-   {
-    "event": "sell-skip",
-    "why": "quote under the full cost",
-    "at": "2026-12-13T02:00:44.764Z"
-   },
-   {
-    "event": "sell-skip",
-    "why": "quote under the full cost",
-    "at": "2026-12-13T02:00:54.573Z"
-   },
-   {
-    "event": "sell-skip",
-    "why": "quote under the full cost",
-    "at": "2026-12-13T02:01:04.665Z"
-   },
-   {
-    "event": "sell-skip",
-    "why": "quote under the full cost",
-    "at": "2026-12-13T02:01:14.849Z"
+    "at": "2026-12-13T02:16:19.703Z"
    },
    {
     "event": "red-exit-hold",
@@ -1163,7 +1048,119 @@
     "why": "retry-wait",
     "pnlPct": -27.26,
     "floorLamports": null,
-    "at": "2026-12-13T02:01:24.812Z"
+    "at": "2026-12-13T02:16:30.095Z"
+   },
+   {
+    "event": "red-exit-want",
+    "pool": "DY9uWCwiue23mmq14G2YVYWyXHSYn8ZjSvYJ36CAvmq1",
+    "sellRaw": "50638354309",
+    "bagRaw": "168794514365",
+    "pnlPct": -30.36,
+    "at": "2026-12-13T02:30:35.365Z"
+   },
+   {
+    "event": "red-exit",
+    "pool": "DY9uWCwiue23mmq14G2YVYWyXHSYn8ZjSvYJ36CAvmq1",
+    "mint": "4o4UheANLdqF4gSV4zWTbCTCercQNSaTm6nVcDetzPb2",
+    "soldRaw": "50638354309",
+    "leftRaw": "118156160056",
+    "costLeft": 0.645657712,
+    "xntBack": 0.1928755,
+    "pnlPct": -30.36,
+    "tries": 9,
+    "sig": "66TFuGd8cWsobcrYJkiMmS9MeWKXYSUb5S979TNjFonGtyQGAo1W4WHEtqe4eR7Q2ZWVromszp1MSXvt6Po5V9em",
+    "at": "2026-12-13T02:30:35.673Z"
+   },
+   {
+    "event": "red-exit-want",
+    "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
+    "sellRaw": "21002006477051",
+    "bagRaw": "70006688256838",
+    "pnlPct": -34.02,
+    "at": "2026-12-13T02:30:36.147Z"
+   },
+   {
+    "event": "red-exit",
+    "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
+    "mint": "5danUCPZtqG3RvhAp6a4Pnr1zA6bQLmyD6oaJ9QEyDW4",
+    "soldRaw": "21002006477051",
+    "leftRaw": "49004681779787",
+    "costLeft": 0.201768035,
+    "xntBack": 0.05706089,
+    "pnlPct": -34.02,
+    "tries": 9,
+    "sig": "4RK3PJygjg9THv6xW3pAbk74Di7gxWZaLjX6jjieqzAcEY8FabwPXG26fi13NYpy57rcR9PQJWZkSYnbJosnoqca",
+    "at": "2026-12-13T02:30:36.780Z"
+   },
+   {
+    "event": "red-exit-want",
+    "pool": "9Yef5bCLr2N2ad6YhiAhU3yE2DAcs9TvaAwuXNELYM9b",
+    "sellRaw": "19876559413971",
+    "bagRaw": "66255198046573",
+    "pnlPct": -27.26,
+    "at": "2026-12-13T02:30:37.271Z"
+   },
+   {
+    "event": "red-exit",
+    "pool": "9Yef5bCLr2N2ad6YhiAhU3yE2DAcs9TvaAwuXNELYM9b",
+    "mint": "7FsciYm7uhctq2qti5LRGJY7ZdnbyiEhGqVqE2tAtcYb",
+    "soldRaw": "19876559413971",
+    "leftRaw": "46378638632602",
+    "costLeft": 0.161414428,
+    "xntBack": 0.05032629,
+    "pnlPct": -27.26,
+    "tries": 9,
+    "sig": "2N3jiH71uib6iCTrFgtVeenGo3SaAtkbdfqzjVH3jViUurJPcxfeLbojAYmxEri2ghYavqdcQUats2BRFCdTTkJy",
+    "at": "2026-12-13T02:30:37.897Z"
+   },
+   {
+    "event": "red-exit-hold",
+    "pool": "DY9uWCwiue23mmq14G2YVYWyXHSYn8ZjSvYJ36CAvmq1",
+    "why": "retry-wait",
+    "pnlPct": -0.6,
+    "floorLamports": null,
+    "at": "2026-12-13T02:30:45.170Z"
+   },
+   {
+    "event": "red-exit-hold",
+    "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
+    "why": "retry-wait",
+    "pnlPct": -5.76,
+    "floorLamports": null,
+    "at": "2026-12-13T02:30:45.226Z"
+   },
+   {
+    "event": "sell-skip",
+    "why": "quote under the full cost",
+    "at": "2026-12-13T02:30:45.318Z"
+   },
+   {
+    "event": "sell-skip",
+    "why": "quote under the full cost",
+    "at": "2026-12-13T02:30:56.337Z"
+   },
+   {
+    "event": "sell-skip",
+    "why": "quote under the full cost",
+    "at": "2026-12-13T02:31:05.944Z"
+   },
+   {
+    "event": "sell-skip",
+    "why": "quote under the full cost",
+    "at": "2026-12-13T02:31:15.770Z"
+   },
+   {
+    "event": "sell-skip",
+    "why": "quote under the full cost",
+    "at": "2026-12-13T02:31:25.874Z"
+   },
+   {
+    "event": "red-exit-hold",
+    "pool": "9Yef5bCLr2N2ad6YhiAhU3yE2DAcs9TvaAwuXNELYM9b",
+    "why": "retry-wait",
+    "pnlPct": -27.27,
+    "floorLamports": null,
+    "at": "2026-12-13T02:31:36.261Z"
    }
   ],
   "realised_xnt": 0
