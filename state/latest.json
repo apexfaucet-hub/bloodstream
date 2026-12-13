@@ -1,5 +1,5 @@
 {
- "at": "2026-12-13T16:05:05Z",
+ "at": "2026-12-13T16:35:05Z",
  "hl_account": {
   "address": "0x0BA8d43e0176324B5a6Ae68e64c37f64e734aE73",
   "account_value": 0.186101,
@@ -986,140 +986,140 @@
     "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
     "why": "quote under the tranche floor",
     "pnlPct": -33.33,
-    "at": "2026-12-13T16:01:37.557Z"
+    "at": "2026-12-13T16:31:54.627Z"
    },
    {
     "event": "red-exit-skip",
     "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
     "why": "quote under the tranche floor",
     "pnlPct": -33.33,
-    "at": "2026-12-13T16:01:47.096Z"
+    "at": "2026-12-13T16:32:03.623Z"
    },
    {
     "event": "red-exit-skip",
     "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
     "why": "quote under the tranche floor",
     "pnlPct": -33.33,
-    "at": "2026-12-13T16:01:58.353Z"
+    "at": "2026-12-13T16:32:13.555Z"
    },
    {
     "event": "red-exit-skip",
     "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
     "why": "quote under the tranche floor",
     "pnlPct": -33.33,
-    "at": "2026-12-13T16:02:07.642Z"
+    "at": "2026-12-13T16:32:23.245Z"
    },
    {
     "event": "red-exit-skip",
     "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
     "why": "quote under the tranche floor",
     "pnlPct": -33.33,
-    "at": "2026-12-13T16:02:17.616Z"
+    "at": "2026-12-13T16:32:33.733Z"
    },
    {
     "event": "red-exit-skip",
     "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
     "why": "quote under the tranche floor",
     "pnlPct": -33.33,
-    "at": "2026-12-13T16:02:27.115Z"
+    "at": "2026-12-13T16:32:43.963Z"
    },
    {
     "event": "red-exit-skip",
     "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
     "why": "quote under the tranche floor",
     "pnlPct": -33.33,
-    "at": "2026-12-13T16:02:37.993Z"
+    "at": "2026-12-13T16:32:53.636Z"
    },
    {
     "event": "red-exit-skip",
     "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
     "why": "quote under the tranche floor",
     "pnlPct": -33.33,
-    "at": "2026-12-13T16:02:47.411Z"
+    "at": "2026-12-13T16:33:03.854Z"
    },
    {
     "event": "red-exit-skip",
     "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
     "why": "quote under the tranche floor",
     "pnlPct": -33.33,
-    "at": "2026-12-13T16:02:57.481Z"
+    "at": "2026-12-13T16:33:13.571Z"
    },
    {
     "event": "red-exit-skip",
     "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
     "why": "quote under the tranche floor",
     "pnlPct": -33.33,
-    "at": "2026-12-13T16:03:08.895Z"
+    "at": "2026-12-13T16:33:23.948Z"
    },
    {
     "event": "red-exit-skip",
     "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
     "why": "quote under the tranche floor",
     "pnlPct": -33.33,
-    "at": "2026-12-13T16:03:17.836Z"
+    "at": "2026-12-13T16:33:33.711Z"
    },
    {
     "event": "red-exit-skip",
     "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
     "why": "quote under the tranche floor",
     "pnlPct": -33.33,
-    "at": "2026-12-13T16:03:28.219Z"
+    "at": "2026-12-13T16:33:43.749Z"
    },
    {
     "event": "red-exit-skip",
     "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
     "why": "quote under the tranche floor",
     "pnlPct": -33.33,
-    "at": "2026-12-13T16:03:38.067Z"
+    "at": "2026-12-13T16:33:56.186Z"
    },
    {
     "event": "red-exit-skip",
     "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
     "why": "quote under the tranche floor",
     "pnlPct": -33.33,
-    "at": "2026-12-13T16:03:47.590Z"
+    "at": "2026-12-13T16:34:03.989Z"
    },
    {
     "event": "red-exit-skip",
     "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
     "why": "quote under the tranche floor",
     "pnlPct": -33.33,
-    "at": "2026-12-13T16:03:57.453Z"
+    "at": "2026-12-13T16:34:14.342Z"
    },
    {
     "event": "red-exit-skip",
     "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
     "why": "quote under the tranche floor",
     "pnlPct": -33.33,
-    "at": "2026-12-13T16:04:07.764Z"
+    "at": "2026-12-13T16:34:25.391Z"
    },
    {
     "event": "red-exit-skip",
     "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
     "why": "quote under the tranche floor",
     "pnlPct": -33.33,
-    "at": "2026-12-13T16:04:17.456Z"
+    "at": "2026-12-13T16:34:36.483Z"
    },
    {
     "event": "red-exit-skip",
     "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
     "why": "quote under the tranche floor",
     "pnlPct": -33.33,
-    "at": "2026-12-13T16:04:27.686Z"
+    "at": "2026-12-13T16:34:44.131Z"
    },
    {
     "event": "red-exit-skip",
     "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
     "why": "quote under the tranche floor",
     "pnlPct": -33.33,
-    "at": "2026-12-13T16:04:39.703Z"
+    "at": "2026-12-13T16:34:54.310Z"
    },
    {
     "event": "red-exit-skip",
     "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
     "why": "quote under the tranche floor",
     "pnlPct": -33.33,
-    "at": "2026-12-13T16:05:00.582Z"
+    "at": "2026-12-13T16:35:04.463Z"
    }
   ],
   "realised_xnt": 0
