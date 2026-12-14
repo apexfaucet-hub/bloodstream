@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T21:05:03Z",
+ "at": "2026-12-14T21:35:03Z",
  "hl_account": {
   "address": "0x0BA8d43e0176324B5a6Ae68e64c37f64e734aE73",
   "account_value": 0.186101,
@@ -566,20 +566,6 @@
     "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
     "why": "quote under the tranche floor",
     "pnlPct": -33.33,
-    "at": "2026-12-14T18:28:05.908Z"
-   },
-   {
-    "event": "red-exit-skip",
-    "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
-    "why": "quote under the tranche floor",
-    "pnlPct": -33.33,
-    "at": "2026-12-14T18:43:10.836Z"
-   },
-   {
-    "event": "red-exit-skip",
-    "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
-    "why": "quote under the tranche floor",
-    "pnlPct": -33.33,
     "at": "2026-12-14T18:58:15.583Z"
    },
    {
@@ -727,6 +713,20 @@
     "why": "quote under the tranche floor",
     "pnlPct": -33.33,
     "at": "2026-12-14T20:57:05.040Z"
+   },
+   {
+    "event": "red-exit-skip",
+    "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
+    "why": "quote under the tranche floor",
+    "pnlPct": -33.33,
+    "at": "2026-12-14T21:12:10.002Z"
+   },
+   {
+    "event": "red-exit-skip",
+    "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
+    "why": "quote under the tranche floor",
+    "pnlPct": -33.33,
+    "at": "2026-12-14T21:27:20.026Z"
    }
   ],
   "realised_xnt": 0
