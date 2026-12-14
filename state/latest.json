@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T06:35:03Z",
+ "at": "2026-12-14T07:05:03Z",
  "hl_account": {
   "address": "0x0BA8d43e0176324B5a6Ae68e64c37f64e734aE73",
   "account_value": 0.186101,
@@ -562,40 +562,6 @@
   },
   "last_trades": [
    {
-    "event": "start",
-    "wallet": "4zGbuYScnzb4Xe4ffiyfjufvpr6W1AN8jQdTyJV7Ly1M",
-    "pools": 156,
-    "probes": 109,
-    "smartWallets": 21,
-    "smartPools": 1,
-    "rule": {
-     "BUY_XNT": 5,
-     "MAX_POS": 160,
-     "RESERVE_XNT": 26.5,
-     "DIP_PCT": 7,
-     "TP_PCT": 8,
-     "SL_PCT": 100,
-     "MAX_HOLD_H": 720,
-     "sizeMult": 1.25,
-     "watchLimit": 1000,
-     "probeXnt": 6,
-     "maxNewBuys": 12,
-     "maxProbe": 120,
-     "deepPool": 0.025,
-     "deepCap": 0.1,
-     "recycleH": 2
-    },
-    "at": "2026-12-14T03:52:45.942Z"
-   },
-   {
-    "event": "red-exit-hold",
-    "pool": "5zXFVRupqKmA4yb8Ro54xVhoebNjYWFcYRtzjiyi1apT",
-    "why": "under-floor",
-    "pnlPct": -59.66,
-    "floorLamports": 4702545383,
-    "at": "2026-12-14T03:53:02.507Z"
-   },
-   {
     "event": "red-exit-hold",
     "pool": "ES8Y8dXgcZFm6kQCbnoKHDiHwaPz1nnmeecRSbgXtAAV",
     "why": "under-floor",
@@ -727,6 +693,20 @@
     "why": "quote under the tranche floor",
     "pnlPct": -33.33,
     "at": "2026-12-14T06:23:32.058Z"
+   },
+   {
+    "event": "red-exit-skip",
+    "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
+    "why": "quote under the tranche floor",
+    "pnlPct": -33.33,
+    "at": "2026-12-14T06:38:34.088Z"
+   },
+   {
+    "event": "red-exit-skip",
+    "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
+    "why": "quote under the tranche floor",
+    "pnlPct": -33.33,
+    "at": "2026-12-14T06:53:39.571Z"
    }
   ],
   "realised_xnt": 0
