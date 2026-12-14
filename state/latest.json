@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T00:05:02Z",
+ "at": "2026-12-14T00:35:02Z",
  "hl_account": {
   "address": "0x0BA8d43e0176324B5a6Ae68e64c37f64e734aE73",
   "account_value": 0.186101,
@@ -405,7 +405,7 @@
   ],
   "why": "Floor is $2.50. Size may rise when the account can margin it."
  },
- "money_desk": "MONEY DESK 2026-12-13\nOutside income: 24 h $0.025 (~0.02 EUR), 7 d $2.841 from 19 payers (10 new), 30 d $17.517\nTop products 7 d: gas-drop $1.5 (3 payers), micro-bridge $0.32 (1 payers), trade-precheck-bundle $0.1 (1 payers), perp-alpha-bundle $0.1 (1 payers), token-deep-brief $0.1 (1 payers)\nCosts 7 d: spent outside $0, Arc faucet payouts $0 + gas $0. Net 7 d: $2.841\nBazaar ranks: token verdict not in top 20; base token verdict 2; decode transaction 7; web search not in top 20; honeypot check base not in top 20; token price not in top 20\nExperiment post-verdict: no payers before or after: did not move money, try a different lever\nExperiment relist-all-cdp: too few payers to judge (1 -> 2): leave it as it is, no undo, no repeat\nExperiment listing-text: too few payers to judge (1 -> 0): leave it as it is, no undo, no repeat\nExperiment base-price: no payers before or after: did not move money, try a different lever\nExperiment multichain-verdict: no payers before or after: did not move money, try a different lever\nExperiment payai-listing: too few payers to judge (3 -> 1): leave it as it is, no undo, no repeat\nExperiment chat-listing-words: too few payers to judge (1 -> 0): leave it as it is, no undo, no repeat\nExperiment new-tools-listing-words: no payers before or after: did not move money, try a different lever\nExperiment prediction-tools: no payers before or after: did not move money, try a different lever\nExperiment rwa-tools: no payers before or after: did not move money, try a different lever\nExperiment web-listing-words: MORE payers after (6 -> 10): keep, try the same move elsewhere\nExperiment prediction-names-fit-32: no payers before or after: did not move money, try a different lever\nExperiment gas-refill-target-045: no payers before or after: did not move money, try a different lever\nExperiment funding-gap: no payers before or after: did not move money, try a different lever\nExperiment funding-gap-premium: too few payers to judge (0 -> 1): leave it as it is, no undo, no repeat\nExperiment token-safety-words: too few payers to judge (1 -> 0): leave it as it is, no undo, no repeat\nExperiment named-the-unnamed-6: too few payers to judge (1 -> 0): leave it as it is, no undo, no repeat\nExperiment email-listing-words: too few payers to judge (1 -> 1): leave it as it is, no undo, no repeat\nExperiment bazaar-seo-2026-11-13: too few payers to judge (1 -> 0): leave it as it is, no undo, no repeat\nExperiment defi-dex-suite-2026-11-14: no payers before or after: did not move money, try a different lever\nExperiment html-markdown-seo-2026-11-14: too few payers to judge (3 -> 4): leave it as it is, no undo, no repeat\nExperiment hl-sol-trend-dip-2026-11-14: no payers before or after: did not move money, try a different lever\nExperiment money-door-2026-12-07: running (judge on 2026-12-14)\nExperiment domain-check-price-2x-2026-12-08: running (judge on 2026-12-15)\nExperiment pool-family-price-2x-2026-12-08: running (judge on 2026-12-15)\nTrading 24 h, Hyperli",
+ "money_desk": "MONEY DESK 2026-12-14\nOutside income: 24 h $0.119 (~0.10 EUR), 7 d $2.385 from 19 payers (11 new), 30 d $17.61\nTop products 7 d: gas-drop $1.5 (3 payers), micro-bridge $0.32 (1 payers), api-pass-starter $0.1 (1 payers), send-gas $0.05 (1 payers), domain-check $0.046 (1 payers)\nCosts 7 d: spent outside $0.024, Arc faucet payouts $0 + gas $0. Net 7 d: $2.361\nBazaar ranks: token verdict not in top 20; base token verdict 1; decode transaction 7; web search not in top 20; honeypot check base not in top 20; token price not in top 20\nExperiment post-verdict: no payers before or after: did not move money, try a different lever\nExperiment relist-all-cdp: too few payers to judge (1 -> 2): leave it as it is, no undo, no repeat\nExperiment listing-text: too few payers to judge (1 -> 0): leave it as it is, no undo, no repeat\nExperiment base-price: no payers before or after: did not move money, try a different lever\nExperiment multichain-verdict: no payers before or after: did not move money, try a different lever\nExperiment payai-listing: too few payers to judge (3 -> 1): leave it as it is, no undo, no repeat\nExperiment chat-listing-words: too few payers to judge (1 -> 0): leave it as it is, no undo, no repeat\nExperiment new-tools-listing-words: no payers before or after: did not move money, try a different lever\nExperiment prediction-tools: no payers before or after: did not move money, try a different lever\nExperiment rwa-tools: no payers before or after: did not move money, try a different lever\nExperiment web-listing-words: MORE payers after (6 -> 10): keep, try the same move elsewhere\nExperiment prediction-names-fit-32: no payers before or after: did not move money, try a different lever\nExperiment gas-refill-target-045: no payers before or after: did not move money, try a different lever\nExperiment funding-gap: no payers before or after: did not move money, try a different lever\nExperiment funding-gap-premium: too few payers to judge (0 -> 1): leave it as it is, no undo, no repeat\nExperiment token-safety-words: too few payers to judge (1 -> 0): leave it as it is, no undo, no repeat\nExperiment named-the-unnamed-6: too few payers to judge (1 -> 0): leave it as it is, no undo, no repeat\nExperiment email-listing-words: too few payers to judge (1 -> 1): leave it as it is, no undo, no repeat\nExperiment bazaar-seo-2026-11-13: too few payers to judge (1 -> 0): leave it as it is, no undo, no repeat\nExperiment defi-dex-suite-2026-11-14: no payers before or after: did not move money, try a different lever\nExperiment html-markdown-seo-2026-11-14: too few payers to judge (3 -> 4): leave it as it is, no undo, no repeat\nExperiment hl-sol-trend-dip-2026-11-14: no payers before or after: did not move money, try a different lever\nExperiment money-door-2026-12-07: running (judge on 2026-12-14)\nExperiment domain-check-price-2x-2026-12-08: running (judge on 2026-12-15)\nExperiment pool-family-price-2x-2026-12-08: running (judge on 2026-12-15)\nTrading 24 h, Hyperliquid (all bo",
  "x1_dip_trader": {
   "open": {
    "CJywFfsfgoo5GS4KeAtFfb1hqQbJuBRuTi3wD6tGP59u": {
@@ -566,140 +566,140 @@
     "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
     "why": "quote under the tranche floor",
     "pnlPct": -33.33,
-    "at": "2026-12-14T00:01:47.502Z"
+    "at": "2026-12-14T00:31:46.744Z"
    },
    {
     "event": "red-exit-skip",
     "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
     "why": "quote under the tranche floor",
     "pnlPct": -33.33,
-    "at": "2026-12-14T00:01:57.540Z"
+    "at": "2026-12-14T00:31:56.517Z"
    },
    {
     "event": "red-exit-skip",
     "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
     "why": "quote under the tranche floor",
     "pnlPct": -33.33,
-    "at": "2026-12-14T00:02:07.585Z"
+    "at": "2026-12-14T00:32:06.609Z"
    },
    {
     "event": "red-exit-skip",
     "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
     "why": "quote under the tranche floor",
     "pnlPct": -33.33,
-    "at": "2026-12-14T00:02:17.844Z"
+    "at": "2026-12-14T00:32:16.507Z"
    },
    {
     "event": "red-exit-skip",
     "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
     "why": "quote under the tranche floor",
     "pnlPct": -33.33,
-    "at": "2026-12-14T00:02:27.674Z"
+    "at": "2026-12-14T00:32:26.563Z"
    },
    {
     "event": "red-exit-skip",
     "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
     "why": "quote under the tranche floor",
     "pnlPct": -33.33,
-    "at": "2026-12-14T00:02:38.048Z"
+    "at": "2026-12-14T00:32:36.655Z"
    },
    {
     "event": "red-exit-skip",
     "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
     "why": "quote under the tranche floor",
     "pnlPct": -33.33,
-    "at": "2026-12-14T00:02:47.742Z"
+    "at": "2026-12-14T00:32:46.961Z"
    },
    {
     "event": "red-exit-skip",
     "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
     "why": "quote under the tranche floor",
     "pnlPct": -33.33,
-    "at": "2026-12-14T00:02:58.041Z"
+    "at": "2026-12-14T00:32:56.805Z"
    },
    {
     "event": "red-exit-skip",
     "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
     "why": "quote under the tranche floor",
     "pnlPct": -33.33,
-    "at": "2026-12-14T00:03:07.878Z"
+    "at": "2026-12-14T00:33:06.755Z"
    },
    {
     "event": "red-exit-skip",
     "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
     "why": "quote under the tranche floor",
     "pnlPct": -33.33,
-    "at": "2026-12-14T00:03:17.990Z"
+    "at": "2026-12-14T00:33:16.822Z"
    },
    {
     "event": "red-exit-skip",
     "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
     "why": "quote under the tranche floor",
     "pnlPct": -33.33,
-    "at": "2026-12-14T00:03:27.913Z"
+    "at": "2026-12-14T00:33:26.852Z"
    },
    {
     "event": "red-exit-skip",
     "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
     "why": "quote under the tranche floor",
     "pnlPct": -33.33,
-    "at": "2026-12-14T00:03:38.252Z"
+    "at": "2026-12-14T00:33:36.902Z"
    },
    {
     "event": "red-exit-skip",
     "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
     "why": "quote under the tranche floor",
     "pnlPct": -33.33,
-    "at": "2026-12-14T00:03:48.053Z"
+    "at": "2026-12-14T00:33:47.148Z"
    },
    {
     "event": "red-exit-skip",
     "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
     "why": "quote under the tranche floor",
     "pnlPct": -33.33,
-    "at": "2026-12-14T00:03:58.210Z"
+    "at": "2026-12-14T00:33:57.003Z"
    },
    {
     "event": "red-exit-skip",
     "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
     "why": "quote under the tranche floor",
     "pnlPct": -33.33,
-    "at": "2026-12-14T00:04:08.224Z"
+    "at": "2026-12-14T00:34:07.037Z"
    },
    {
     "event": "red-exit-skip",
     "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
     "why": "quote under the tranche floor",
     "pnlPct": -33.33,
-    "at": "2026-12-14T00:04:18.221Z"
+    "at": "2026-12-14T00:34:17.134Z"
    },
    {
     "event": "red-exit-skip",
     "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
     "why": "quote under the tranche floor",
     "pnlPct": -33.33,
-    "at": "2026-12-14T00:04:28.417Z"
+    "at": "2026-12-14T00:34:27.163Z"
    },
    {
     "event": "red-exit-skip",
     "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
     "why": "quote under the tranche floor",
     "pnlPct": -33.33,
-    "at": "2026-12-14T00:04:38.514Z"
+    "at": "2026-12-14T00:34:37.174Z"
    },
    {
     "event": "red-exit-skip",
     "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
     "why": "quote under the tranche floor",
     "pnlPct": -33.33,
-    "at": "2026-12-14T00:04:48.949Z"
+    "at": "2026-12-14T00:34:47.543Z"
    },
    {
     "event": "red-exit-skip",
     "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
     "why": "quote under the tranche floor",
     "pnlPct": -33.33,
-    "at": "2026-12-14T00:04:58.744Z"
+    "at": "2026-12-14T00:34:57.873Z"
    }
   ],
   "realised_xnt": 0
