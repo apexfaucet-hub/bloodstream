@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T19:05:03Z",
+ "at": "2026-12-15T19:35:03Z",
  "hl_account": {
   "address": "0x0BA8d43e0176324B5a6Ae68e64c37f64e734aE73",
   "account_value": 0.186101,
@@ -566,13 +566,6 @@
     "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
     "why": "quote under the tranche floor",
     "pnlPct": -33.33,
-    "at": "2026-12-15T14:18:19.191Z"
-   },
-   {
-    "event": "red-exit-skip",
-    "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
-    "why": "quote under the tranche floor",
-    "pnlPct": -33.33,
     "at": "2026-12-15T14:33:20.636Z"
    },
    {
@@ -700,6 +693,13 @@
     "why": "quote under the tranche floor",
     "pnlPct": -16.67,
     "at": "2026-12-15T19:05:02.123Z"
+   },
+   {
+    "event": "red-exit-skip",
+    "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
+    "why": "quote under the tranche floor",
+    "pnlPct": -16.67,
+    "at": "2026-12-15T19:20:10.609Z"
    }
   ],
   "realised_xnt": 0
