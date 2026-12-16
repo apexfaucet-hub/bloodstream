@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T08:35:03Z",
+ "at": "2026-12-16T09:05:03Z",
  "hl_account": {
   "address": "0x0BA8d43e0176324B5a6Ae68e64c37f64e734aE73",
   "account_value": 0.186101,
@@ -540,48 +540,9 @@
     "tier": "std",
     "dipPct": 21.95,
     "restoredFromWriteoffAt": "2026-12-13T00:29:47.908Z"
-   },
-   "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX": {
-    "mint": "5danUCPZtqG3RvhAp6a4Pnr1zA6bQLmyD6oaJ9QEyDW4",
-    "tokRaw": 1798638,
-    "costLamports": 6,
-    "t": 1796642615939,
-    "entry": 4.083253069540258e-06,
-    "sig": "5ty57B9QNcsW5UapqtYQMYCwbs7VdERNEQd3tvNvWvp3kf815cDKbATSLkQJDB3q9z2TP16NAYhjC5McdKu74TC8",
-    "poolXnt": 747336979247,
-    "tpPct": 8,
-    "tier": "std",
-    "dipPct": 26.3,
-    "restoredFromWriteoffAt": "2026-12-13T00:29:47.908Z",
-    "redExit": {
-     "at": 1797172450004,
-     "tries": 57,
-     "soldRaw": 1214381695970919
-    }
    }
   },
   "last_trades": [
-   {
-    "event": "red-exit-skip",
-    "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
-    "why": "quote under the tranche floor",
-    "pnlPct": -16.67,
-    "at": "2026-12-16T03:38:39.750Z"
-   },
-   {
-    "event": "red-exit-skip",
-    "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
-    "why": "quote under the tranche floor",
-    "pnlPct": -16.67,
-    "at": "2026-12-16T03:53:45.745Z"
-   },
-   {
-    "event": "red-exit-skip",
-    "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
-    "why": "quote under the tranche floor",
-    "pnlPct": -16.67,
-    "at": "2026-12-16T04:08:51.767Z"
-   },
    {
     "event": "red-exit-skip",
     "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
@@ -700,9 +661,39 @@
     "why": "quote under the tranche floor",
     "pnlPct": -16.67,
     "at": "2026-12-16T08:25:43.785Z"
+   },
+   {
+    "event": "red-exit-skip",
+    "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
+    "why": "quote under the tranche floor",
+    "pnlPct": -16.67,
+    "at": "2026-12-16T08:40:48.814Z"
+   },
+   {
+    "event": "exit-want",
+    "why": "tp",
+    "piggySkim": 0,
+    "at": "2026-12-16T08:45:41.875Z"
+   },
+   {
+    "event": "sell",
+    "why": "tp",
+    "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
+    "mint": "5danUCPZtqG3RvhAp6a4Pnr1zA6bQLmyD6oaJ9QEyDW4",
+    "xntBack": 1e-08,
+    "cost": 6e-09,
+    "pnlPct": 66.67,
+    "tier": "std",
+    "dipPct": 26.3,
+    "tpPct": 8,
+    "piggyXnt": 0,
+    "peakPnlPct": 66.67,
+    "holdH": 213.37,
+    "sig": "5QxgES8DSrBPUqQTA1mhwJN8WHSSENcpE6ikFWBVdyt5H1Gtd83BFKLB9vF18TMaTXfYpmHHvfcXSpS37788C8TX",
+    "at": "2026-12-16T08:45:42.309Z"
    }
   ],
-  "realised_xnt": 0
+  "realised_xnt": 0.0
  },
  "last_apply": "unchanged"
 }
