@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T14:35:03Z",
+ "at": "2026-12-17T15:05:03Z",
  "hl_account": {
   "address": "0x0BA8d43e0176324B5a6Ae68e64c37f64e734aE73",
   "account_value": 0.186101,
@@ -413,36 +413,6 @@
  "money_desk": "MONEY DESK 2026-12-17\nOutside income: 24 h $0.296 (~0.25 EUR), 7 d $2.917 from 24 payers (13 new), 30 d $17.22\nTop products 7 d: gas-drop $1.5 (3 payers), micro-bridge $0.32 (1 payers), solana-token-report $0.15 (1 payers), domain-check $0.082 (4 payers), github-repo-intel $0.061 (2 payers)\nCosts 7 d: spent outside $0.025, Arc faucet payouts $0.08 + gas $0.019. Net 7 d: $2.793\nBazaar ranks: token verdict not in top 20; base token verdict 1; decode transaction 6; web search not in top 20; honeypot check base not in top 20; token price not in top 20\nExperiment post-verdict: no payers before or after: did not move money, try a different lever\nExperiment relist-all-cdp: too few payers to judge (1 -> 2): leave it as it is, no undo, no repeat\nExperiment listing-text: too few payers to judge (1 -> 0): leave it as it is, no undo, no repeat\nExperiment base-price: no payers before or after: did not move money, try a different lever\nExperiment multichain-verdict: no payers before or after: did not move money, try a different lever\nExperiment payai-listing: too few payers to judge (3 -> 1): leave it as it is, no undo, no repeat\nExperiment chat-listing-words: too few payers to judge (1 -> 0): leave it as it is, no undo, no repeat\nExperiment new-tools-listing-words: no payers before or after: did not move money, try a different lever\nExperiment prediction-tools: no payers before or after: did not move money, try a different lever\nExperiment rwa-tools: no payers before or after: did not move money, try a different lever\nExperiment web-listing-words: MORE payers after (6 -> 10): keep, try the same move elsewhere\nExperiment prediction-names-fit-32: no payers before or after: did not move money, try a different lever\nExperiment gas-refill-target-045: no payers before or after: did not move money, try a different lever\nExperiment funding-gap: no payers before or after: did not move money, try a different lever\nExperiment funding-gap-premium: too few payers to judge (0 -> 1): leave it as it is, no undo, no repeat\nExperiment token-safety-words: too few payers to judge (1 -> 0): leave it as it is, no undo, no repeat\nExperiment named-the-unnamed-6: too few payers to judge (1 -> 0): leave it as it is, no undo, no repeat\nExperiment email-listing-words: too few payers to judge (1 -> 1): leave it as it is, no undo, no repeat\nExperiment bazaar-seo-2026-11-13: too few payers to judge (1 -> 0): leave it as it is, no undo, no repeat\nExperiment defi-dex-suite-2026-11-14: no payers before or after: did not move money, try a different lever\nExperiment html-markdown-seo-2026-11-14: too few payers to judge (3 -> 4): leave it as it is, no undo, no repeat\nExperiment hl-sol-trend-dip-2026-11-14: no payers before or after: did not move money, try a different lever\nExperiment money-door-2026-12-07: too few payers to judge (4 -> 3): leave it as it is, no undo, no repeat\nExperiment domain-check-price-2x-2026-12-08: too few payers to judge (2 -> 3): leave it as it is, no undo, no repeat\nEx",
  "x1_dip_trader": {
   "open": {
-   "CJywFfsfgoo5GS4KeAtFfb1hqQbJuBRuTi3wD6tGP59u": {
-    "mint": "6To4f6r9X3WFsLwWLFdj7ju8BNquzZwupVHUc8oS5pgP",
-    "tokRaw": 5,
-    "costLamports": 142,
-    "t": 1795506315902,
-    "entry": 2.1419831431318033e-06,
-    "sig": "5Rw6QYJFcoMGHkiCNoQDv2nWZ2RaVMkKuTidg2SUPLYuh5tCDvuFvuuTceGskx4asxyNEhfJihmdbm9mdfQwVguZ",
-    "poolXnt": 1005203302541,
-    "tpPct": 8,
-    "tier": "deep",
-    "dipPct": 7.31,
-    "brain": {
-     "w": 0,
-     "f": -0.5919,
-     "l": 0,
-     "c": 0,
-     "h": 0.0484,
-     "score": -0.1087,
-     "mult": 1,
-     "hurst": 0.5971,
-     "half": null,
-     "ent": 0.0093,
-     "gap": 0.053
-    },
-    "redExit": {
-     "at": 1797478833294,
-     "tries": 51,
-     "soldRaw": 357538115
-    }
-   },
    "CxfqsTnGQ6irNpFBEJwHWiepGh3WJTaLxEKSi5WBJieA": {
     "mint": "EHca8R5L6dL5E6dHNaE6of9JSjMQ9uvBnrmXqffkdJTV",
     "tokRaw": 87229718066,
@@ -548,27 +518,6 @@
    }
   },
   "last_trades": [
-   {
-    "event": "red-exit-skip",
-    "pool": "CJywFfsfgoo5GS4KeAtFfb1hqQbJuBRuTi3wD6tGP59u",
-    "why": "quote under the tranche floor",
-    "pnlPct": -15.49,
-    "at": "2026-12-17T09:42:43.293Z"
-   },
-   {
-    "event": "red-exit-skip",
-    "pool": "CJywFfsfgoo5GS4KeAtFfb1hqQbJuBRuTi3wD6tGP59u",
-    "why": "quote under the tranche floor",
-    "pnlPct": -15.49,
-    "at": "2026-12-17T09:57:49.860Z"
-   },
-   {
-    "event": "red-exit-skip",
-    "pool": "CJywFfsfgoo5GS4KeAtFfb1hqQbJuBRuTi3wD6tGP59u",
-    "why": "quote under the tranche floor",
-    "pnlPct": -15.49,
-    "at": "2026-12-17T10:12:57.019Z"
-   },
    {
     "event": "red-exit-skip",
     "pool": "CJywFfsfgoo5GS4KeAtFfb1hqQbJuBRuTi3wD6tGP59u",
@@ -687,9 +636,39 @@
     "why": "quote under the tranche floor",
     "pnlPct": -15.49,
     "at": "2026-12-17T14:29:28.303Z"
+   },
+   {
+    "event": "red-exit-skip",
+    "pool": "CJywFfsfgoo5GS4KeAtFfb1hqQbJuBRuTi3wD6tGP59u",
+    "why": "quote under the tranche floor",
+    "pnlPct": -15.49,
+    "at": "2026-12-17T14:44:36.822Z"
+   },
+   {
+    "event": "exit-want",
+    "why": "tp",
+    "piggySkim": 0,
+    "at": "2026-12-17T14:46:57.953Z"
+   },
+   {
+    "event": "sell",
+    "why": "tp",
+    "pool": "CJywFfsfgoo5GS4KeAtFfb1hqQbJuBRuTi3wD6tGP59u",
+    "mint": "6To4f6r9X3WFsLwWLFdj7ju8BNquzZwupVHUc8oS5pgP",
+    "xntBack": 1.67e-07,
+    "cost": 1.42e-07,
+    "pnlPct": 17.61,
+    "tier": "deep",
+    "dipPct": 7.31,
+    "tpPct": 8,
+    "piggyXnt": 0,
+    "peakPnlPct": 17.61,
+    "holdH": 559.03,
+    "sig": "5qWvr1nkwbJe1xNcUNwYTMtN2TetrYbBEjxCCqKaK52c46sMXyzKnge6Dfwu2iwEBpG2xZaj6Axni8EiptZVVkjJ",
+    "at": "2026-12-17T14:46:58.529Z"
    }
   ],
-  "realised_xnt": 0
+  "realised_xnt": 0.0
  },
  "last_apply": "unchanged"
 }
