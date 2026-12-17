@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T07:05:03Z",
+ "at": "2026-12-17T07:35:03Z",
  "hl_account": {
   "address": "0x0BA8d43e0176324B5a6Ae68e64c37f64e734aE73",
   "account_value": 0.186101,
@@ -549,22 +549,6 @@
   },
   "last_trades": [
    {
-    "event": "red-exit-hold",
-    "pool": "61ubKfh7a2anGPtUtMR5npLCzvqobwRouaXPQV7bUyJE",
-    "why": "under-floor",
-    "pnlPct": -58.68,
-    "floorLamports": 3900000000,
-    "at": "2026-12-16T23:46:50.168Z"
-   },
-   {
-    "event": "red-exit-hold",
-    "pool": "CxfqsTnGQ6irNpFBEJwHWiepGh3WJTaLxEKSi5WBJieA",
-    "why": "under-floor",
-    "pnlPct": -60.45,
-    "floorLamports": 1263018948,
-    "at": "2026-12-16T23:46:50.192Z"
-   },
-   {
     "event": "red-exit-want",
     "pool": "CJywFfsfgoo5GS4KeAtFfb1hqQbJuBRuTi3wD6tGP59u",
     "sellRaw": "2",
@@ -699,6 +683,20 @@
     "why": "quote under the tranche floor",
     "pnlPct": -15.49,
     "at": "2026-12-17T06:56:39.512Z"
+   },
+   {
+    "event": "red-exit-skip",
+    "pool": "CJywFfsfgoo5GS4KeAtFfb1hqQbJuBRuTi3wD6tGP59u",
+    "why": "quote under the tranche floor",
+    "pnlPct": -15.49,
+    "at": "2026-12-17T07:11:43.693Z"
+   },
+   {
+    "event": "red-exit-skip",
+    "pool": "CJywFfsfgoo5GS4KeAtFfb1hqQbJuBRuTi3wD6tGP59u",
+    "why": "quote under the tranche floor",
+    "pnlPct": -15.49,
+    "at": "2026-12-17T07:26:51.958Z"
    }
   ],
   "realised_xnt": 0
