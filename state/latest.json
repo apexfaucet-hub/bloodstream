@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T03:35:05Z",
+ "at": "2026-12-17T04:05:02Z",
  "hl_account": {
   "address": "0x0BA8d43e0176324B5a6Ae68e64c37f64e734aE73",
   "account_value": 0.186101,
@@ -415,8 +415,8 @@
   "open": {
    "CJywFfsfgoo5GS4KeAtFfb1hqQbJuBRuTi3wD6tGP59u": {
     "mint": "6To4f6r9X3WFsLwWLFdj7ju8BNquzZwupVHUc8oS5pgP",
-    "tokRaw": 7,
-    "costLamports": 200,
+    "tokRaw": 5,
+    "costLamports": 142,
     "t": 1795506315902,
     "entry": 2.1419831431318033e-06,
     "sig": "5Rw6QYJFcoMGHkiCNoQDv2nWZ2RaVMkKuTidg2SUPLYuh5tCDvuFvuuTceGskx4asxyNEhfJihmdbm9mdfQwVguZ",
@@ -438,9 +438,9 @@
      "gap": 0.053
     },
     "redExit": {
-     "at": 1796989755876,
-     "tries": 50,
-     "soldRaw": 357538113
+     "at": 1797478833294,
+     "tries": 51,
+     "soldRaw": 357538115
     }
    },
    "CxfqsTnGQ6irNpFBEJwHWiepGh3WJTaLxEKSi5WBJieA": {
@@ -548,48 +548,6 @@
    }
   },
   "last_trades": [
-   {
-    "event": "red-exit-skip",
-    "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
-    "why": "quote under the tranche floor",
-    "pnlPct": -16.67,
-    "at": "2026-12-16T06:40:01.957Z"
-   },
-   {
-    "event": "red-exit-skip",
-    "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
-    "why": "quote under the tranche floor",
-    "pnlPct": -16.67,
-    "at": "2026-12-16T06:55:07.989Z"
-   },
-   {
-    "event": "red-exit-skip",
-    "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
-    "why": "quote under the tranche floor",
-    "pnlPct": -16.67,
-    "at": "2026-12-16T07:10:13.775Z"
-   },
-   {
-    "event": "red-exit-skip",
-    "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
-    "why": "quote under the tranche floor",
-    "pnlPct": -16.67,
-    "at": "2026-12-16T07:25:18.103Z"
-   },
-   {
-    "event": "red-exit-skip",
-    "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
-    "why": "quote under the tranche floor",
-    "pnlPct": -16.67,
-    "at": "2026-12-16T07:40:24.597Z"
-   },
-   {
-    "event": "red-exit-skip",
-    "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
-    "why": "quote under the tranche floor",
-    "pnlPct": -16.67,
-    "at": "2026-12-16T07:55:29.609Z"
-   },
    {
     "event": "red-exit-skip",
     "pool": "AnoS92LXhQa1577vFax9ptRPAZsqGYU6CJzWTR1bDQPX",
@@ -723,6 +681,58 @@
     "pnlPct": -60.45,
     "floorLamports": 1263018948,
     "at": "2026-12-16T23:46:50.192Z"
+   },
+   {
+    "event": "red-exit-want",
+    "pool": "CJywFfsfgoo5GS4KeAtFfb1hqQbJuBRuTi3wD6tGP59u",
+    "sellRaw": "2",
+    "bagRaw": "7",
+    "pnlPct": -33,
+    "at": "2026-12-17T03:40:34.104Z"
+   },
+   {
+    "event": "red-exit",
+    "pool": "CJywFfsfgoo5GS4KeAtFfb1hqQbJuBRuTi3wD6tGP59u",
+    "mint": "6To4f6r9X3WFsLwWLFdj7ju8BNquzZwupVHUc8oS5pgP",
+    "soldRaw": "2",
+    "leftRaw": "5",
+    "costLeft": 1.42e-07,
+    "xntBack": 2.2e-08,
+    "pnlPct": -33,
+    "tries": 51,
+    "sig": "27KzHM7f6rC1Ak4tZtJ9JYUTQnnPcNVPchVTuhgQu6g2KMCfyA78KbQ1ircPpF2toZbAo3HFno1Bu4HmnymvuFan",
+    "at": "2026-12-17T03:40:34.527Z"
+   },
+   {
+    "event": "red-exit-hold",
+    "pool": "CJywFfsfgoo5GS4KeAtFfb1hqQbJuBRuTi3wD6tGP59u",
+    "why": "retry-wait",
+    "pnlPct": -5.63,
+    "floorLamports": null,
+    "at": "2026-12-17T03:40:43.891Z"
+   },
+   {
+    "event": "red-exit-hold",
+    "pool": "CJywFfsfgoo5GS4KeAtFfb1hqQbJuBRuTi3wD6tGP59u",
+    "why": "under-floor",
+    "pnlPct": -37.32,
+    "floorLamports": 92,
+    "at": "2026-12-17T03:40:53.614Z"
+   },
+   {
+    "event": "red-exit-hold",
+    "pool": "CJywFfsfgoo5GS4KeAtFfb1hqQbJuBRuTi3wD6tGP59u",
+    "why": "retry-wait",
+    "pnlPct": -35.21,
+    "floorLamports": null,
+    "at": "2026-12-17T03:43:04.464Z"
+   },
+   {
+    "event": "red-exit-skip",
+    "pool": "CJywFfsfgoo5GS4KeAtFfb1hqQbJuBRuTi3wD6tGP59u",
+    "why": "quote under the tranche floor",
+    "pnlPct": -19.01,
+    "at": "2026-12-17T03:55:38.180Z"
    }
   ],
   "realised_xnt": 0.0
