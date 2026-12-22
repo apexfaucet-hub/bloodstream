@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T06:35:02Z",
+ "at": "2026-12-22T07:05:03Z",
  "hl_account": {
   "address": "0x0BA8d43e0176324B5a6Ae68e64c37f64e734aE73",
   "account_value": 0.186101,
@@ -438,19 +438,6 @@
      "gap": 0.1266
     }
    },
-   "61ubKfh7a2anGPtUtMR5npLCzvqobwRouaXPQV7bUyJE": {
-    "mint": "AGMSQQKiC7gKvYsH5AruxqKogjR4A38UsFK4QzBtp6M2",
-    "tokRaw": 2045228994015882,
-    "costLamports": 6000000000,
-    "t": 1795330356511,
-    "entry": 2.9209726950772297e-06,
-    "sig": "52aP89eCNrYQnz8fC3RCrV284qtqS55iNYacSjuAML7QMghb22mEwZg5rv6eUhBV8S6bMLydq69kf6TXajt6TZnM",
-    "poolXnt": 857365525463,
-    "tpPct": 8,
-    "tier": "probe",
-    "dipPct": 16.11,
-    "restoredFromWriteoffAt": "2026-12-13T00:29:47.908Z"
-   },
    "5zXFVRupqKmA4yb8Ro54xVhoebNjYWFcYRtzjiyi1apT": {
     "mint": "GKv3Ct12pCUhXdWhkEqDbLBpEJ52kFWeGQwTHPpFanmn",
     "tokRaw": 382067164082683,
@@ -518,20 +505,6 @@
    }
   },
   "last_trades": [
-   {
-    "event": "red-exit-skip",
-    "pool": "CJywFfsfgoo5GS4KeAtFfb1hqQbJuBRuTi3wD6tGP59u",
-    "why": "quote under the tranche floor",
-    "pnlPct": -15.49,
-    "at": "2026-12-17T12:28:38.146Z"
-   },
-   {
-    "event": "red-exit-skip",
-    "pool": "CJywFfsfgoo5GS4KeAtFfb1hqQbJuBRuTi3wD6tGP59u",
-    "why": "quote under the tranche floor",
-    "pnlPct": -15.49,
-    "at": "2026-12-17T12:43:38.728Z"
-   },
    {
     "event": "red-exit-skip",
     "pool": "CJywFfsfgoo5GS4KeAtFfb1hqQbJuBRuTi3wD6tGP59u",
@@ -692,9 +665,32 @@
     "pnlPct": -58.68,
     "floorLamports": 3900000000,
     "at": "2026-12-17T18:28:58.634Z"
+   },
+   {
+    "event": "exit-want",
+    "why": "time",
+    "piggySkim": 0,
+    "at": "2026-12-22T06:52:44.505Z"
+   },
+   {
+    "event": "sell",
+    "why": "time",
+    "pool": "61ubKfh7a2anGPtUtMR5npLCzvqobwRouaXPQV7bUyJE",
+    "mint": "AGMSQQKiC7gKvYsH5AruxqKogjR4A38UsFK4QzBtp6M2",
+    "xntBack": 2.479181226,
+    "cost": 6,
+    "pnlPct": -58.68,
+    "tier": "probe",
+    "dipPct": 16.11,
+    "tpPct": 8,
+    "piggyXnt": 0,
+    "peakPnlPct": null,
+    "holdH": 720,
+    "sig": "4gmirJiexcfDXMDvEJghz9GURUowErn2YGSu1yTVEZXGBKHPdkL3U7gkUr7kxkeU9cNy8f3qFkJofuaYTHYF7mxx",
+    "at": "2026-12-22T06:52:45.055Z"
    }
   ],
-  "realised_xnt": 0.0
+  "realised_xnt": -3.52082
  },
  "last_apply": "unchanged"
 }
