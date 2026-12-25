@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T14:05:02Z",
+ "at": "2026-12-25T14:35:01Z",
  "hl_account": {
   "address": "0x0BA8d43e0176324B5a6Ae68e64c37f64e734aE73",
   "account_value": 0.186101,
@@ -539,22 +539,6 @@
   },
   "last_trades": [
    {
-    "event": "red-exit-hold",
-    "pool": "4sn8oCQWPikDxBkyRdd1S6bJ24oYjGF16aR7ZqCSXy4v",
-    "why": "retry-wait",
-    "pnlPct": -1.61,
-    "floorLamports": null,
-    "at": "2026-12-25T11:46:15.254Z"
-   },
-   {
-    "event": "red-exit-want",
-    "pool": "4sn8oCQWPikDxBkyRdd1S6bJ24oYjGF16aR7ZqCSXy4v",
-    "sellRaw": "31927395432047",
-    "bagRaw": "106424651440159",
-    "pnlPct": -1.61,
-    "at": "2026-12-25T12:00:21.237Z"
-   },
-   {
     "event": "red-exit",
     "pool": "4sn8oCQWPikDxBkyRdd1S6bJ24oYjGF16aR7ZqCSXy4v",
     "mint": "7SXmUpcBGSAwW5LmtzQVF9jHswZ7xzmdKqWa4nDgL3ER",
@@ -724,6 +708,21 @@
     "pnlPct": -1.07,
     "floorLamports": null,
     "at": "2026-12-25T14:03:14.563Z"
+   },
+   {
+    "event": "red-exit-hold",
+    "pool": "4sn8oCQWPikDxBkyRdd1S6bJ24oYjGF16aR7ZqCSXy4v",
+    "why": "under-floor",
+    "pnlPct": -41.47,
+    "floorLamports": 6181695685,
+    "at": "2026-12-25T14:16:51.352Z"
+   },
+   {
+    "event": "risk-brake",
+    "level": 0,
+    "from": 1,
+    "openDdPct": -41.5,
+    "at": "2026-12-25T14:16:58.562Z"
    }
   ],
   "realised_xnt": 0.0469
