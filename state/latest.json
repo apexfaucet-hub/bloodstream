@@ -1,5 +1,5 @@
 {
- "at": "2026-12-26T08:05:01Z",
+ "at": "2026-12-26T08:35:02Z",
  "hl_account": {
   "address": "0x0BA8d43e0176324B5a6Ae68e64c37f64e734aE73",
   "account_value": 0.186101,
@@ -513,18 +513,6 @@
   },
   "last_trades": [
    {
-    "event": "sell-skip",
-    "why": "quote under the full cost",
-    "at": "2026-12-25T23:08:03.494Z"
-   },
-   {
-    "event": "risk-brake",
-    "level": 1,
-    "from": 0.5,
-    "openDdPct": 4.4,
-    "at": "2026-12-25T23:08:13.137Z"
-   },
-   {
     "event": "red-exit-hold",
     "pool": "4sn8oCQWPikDxBkyRdd1S6bJ24oYjGF16aR7ZqCSXy4v",
     "why": "retry-wait",
@@ -674,6 +662,20 @@
     "holdH": 720,
     "sig": "2o7iKFQvRevAvV4Bedv3fYZZpGHtcirn9E9vBWsPEjYKNBrDnVGYq3A9EQRV4khpt9LPHdJEmowXE9cS972FVNHL",
     "at": "2026-12-26T07:38:08.115Z"
+   },
+   {
+    "event": "risk-brake",
+    "level": 0.5,
+    "from": 0,
+    "openDdPct": 0,
+    "at": "2026-12-26T08:32:16.387Z"
+   },
+   {
+    "event": "risk-brake",
+    "level": 0,
+    "from": 0.5,
+    "openDdPct": -45.3,
+    "at": "2026-12-26T08:32:26.440Z"
    }
   ],
   "realised_xnt": -3.19597
