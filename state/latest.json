@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28T03:05:04Z",
+ "at": "2026-12-28T03:35:05Z",
  "hl_account": {
   "address": "0x0BA8d43e0176324B5a6Ae68e64c37f64e734aE73",
   "account_value": 0.186101,
@@ -463,51 +463,9 @@
     "tier": "std",
     "dipPct": 21.95,
     "restoredFromWriteoffAt": "2026-12-13T00:29:47.908Z"
-   },
-   "Ec3Keyy1yemycLRjh8PgkKiDJaD3w77UBLViwtB5zmSJ": {
-    "mint": "6qcfgsnzo2s1UpkVhKN9i79B4eibj2iEaREsbYcbyVgM",
-    "tokRaw": 177033940888658,
-    "costLamports": 9077720319,
-    "t": 1798413057163,
-    "entry": 5.1034642278946465e-05,
-    "sig": "5wEdRsA4UrLyw2KLJJ94LXJtaUXyi8npDiD1RsE7utpzAu9EHNQQ4a8mzVGTz8nZ1WoqiJMPZASuUstAmACYENgX",
-    "poolXnt": 4931484816054,
-    "tpPct": 8,
-    "tier": "deep",
-    "dipPct": 8.35,
-    "v2": true,
-    "setup": "deep-dip",
-    "brain": {
-     "w": 0,
-     "f": -0.8204,
-     "l": 0,
-     "c": 0,
-     "h": 0.0537,
-     "score": -0.2893,
-     "mult": 0.6,
-     "hurst": 0.5613,
-     "half": 363.51,
-     "ent": 0.1637,
-     "gap": 0.0038
-    }
    }
   },
   "last_trades": [
-   {
-    "event": "red-exit-hold",
-    "pool": "4sn8oCQWPikDxBkyRdd1S6bJ24oYjGF16aR7ZqCSXy4v",
-    "why": "retry-wait",
-    "pnlPct": -26.95,
-    "floorLamports": null,
-    "at": "2026-12-25T23:38:21.831Z"
-   },
-   {
-    "event": "risk-brake",
-    "level": 0.5,
-    "from": 1,
-    "openDdPct": -26.9,
-    "at": "2026-12-25T23:38:31.745Z"
-   },
    {
     "event": "red-exit-hold",
     "pool": "4sn8oCQWPikDxBkyRdd1S6bJ24oYjGF16aR7ZqCSXy4v",
@@ -687,9 +645,32 @@
     "pnlPct": -0.56,
     "floorLamports": null,
     "at": "2026-12-27T23:11:08.086Z"
+   },
+   {
+    "event": "exit-want",
+    "why": "fair",
+    "piggySkim": 0,
+    "at": "2026-12-28T03:34:19.912Z"
+   },
+   {
+    "event": "sell",
+    "why": "fair",
+    "pool": "Ec3Keyy1yemycLRjh8PgkKiDJaD3w77UBLViwtB5zmSJ",
+    "mint": "6qcfgsnzo2s1UpkVhKN9i79B4eibj2iEaREsbYcbyVgM",
+    "xntBack": 9.313347795,
+    "cost": 9.077720319,
+    "pnlPct": 2.6,
+    "tier": "deep",
+    "dipPct": 8.35,
+    "tpPct": 8,
+    "piggyXnt": 0,
+    "peakPnlPct": null,
+    "holdH": 4.39,
+    "sig": "3Hf3cmCt3i1z65iF2bD6pMxDz6yzaRnmEy1YE9azMbQrXXAzbJPZU3PYF3U2cneMa9s4kTVqqVFRDjenJLzn1hpN",
+    "at": "2026-12-28T03:34:20.295Z"
    }
   ],
-  "realised_xnt": -12.96342
+  "realised_xnt": -12.72779
  },
  "last_apply": "unchanged"
 }
