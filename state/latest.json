@@ -1,5 +1,5 @@
 {
- "at": "2026-12-29T18:05:05Z",
+ "at": "2026-12-29T18:35:03Z",
  "hl_account": {
   "address": "0x0BA8d43e0176324B5a6Ae68e64c37f64e734aE73",
   "account_value": 0.186101,
@@ -41,18 +41,6 @@
   }
  },
  "scalper_last_events": [
-  {
-   "event": "entry",
-   "coin": "RUNE",
-   "side": "short",
-   "px": 0.64514,
-   "sz": 16.3,
-   "lev": 4,
-   "notional": 10.52,
-   "move60s": 0.00263,
-   "how": "maker",
-   "at": "2026-11-05T00:19:36Z"
-  },
   {
    "event": "exit",
    "coin": "RUNE",
@@ -382,6 +370,20 @@
     "lev": 4
    },
    "at": "2026-12-16T23:46:36Z"
+  },
+  {
+   "event": "start",
+   "coins": 39,
+   "floor": 2.5,
+   "rule": {
+    "z": 9.0,
+    "tp": 0.65,
+    "sl": 3.0,
+    "hold_s": 300.0,
+    "notional": 10.5,
+    "lev": 4
+   },
+   "at": "2026-12-29T18:15:17Z"
   }
  ],
  "scalper_params_now": {
@@ -440,20 +442,6 @@
    }
   },
   "last_trades": [
-   {
-    "event": "risk-brake",
-    "level": 0.5,
-    "from": 0,
-    "openDdPct": 0,
-    "at": "2026-12-26T08:32:16.387Z"
-   },
-   {
-    "event": "risk-brake",
-    "level": 0,
-    "from": 0.5,
-    "openDdPct": -45.3,
-    "at": "2026-12-26T08:32:26.440Z"
-   },
    {
     "event": "start",
     "wallet": "4zGbuYScnzb4Xe4ffiyfjufvpr6W1AN8jQdTyJV7Ly1M",
@@ -650,6 +638,40 @@
     "holdH": 720,
     "sig": "oeqLp5tW1zGUYHhWgqKp3yrq9ko9SVPask9gZTTapPnALebGDWB988CHW9Jye371kkoTLwrzXopQVWRgkaNcGnQ",
     "at": "2026-12-28T07:37:12.875Z"
+   },
+   {
+    "event": "start",
+    "wallet": "4zGbuYScnzb4Xe4ffiyfjufvpr6W1AN8jQdTyJV7Ly1M",
+    "pools": 158,
+    "probes": 99,
+    "smartWallets": 21,
+    "smartPools": 1,
+    "rule": {
+     "BUY_XNT": 5,
+     "MAX_POS": 160,
+     "RESERVE_XNT": 26.5,
+     "DIP_PCT": 7,
+     "TP_PCT": 8,
+     "SL_PCT": 100,
+     "MAX_HOLD_H": 720,
+     "sizeMult": 1.25,
+     "watchLimit": 1000,
+     "probeXnt": 2,
+     "maxNewBuys": 12,
+     "maxProbe": 40,
+     "deepPool": 0.025,
+     "deepCap": 0.1,
+     "recycleH": 2
+    },
+    "at": "2026-12-29T18:15:10.787Z"
+   },
+   {
+    "event": "red-exit-hold",
+    "pool": "CxfqsTnGQ6irNpFBEJwHWiepGh3WJTaLxEKSi5WBJieA",
+    "why": "under-floor",
+    "pnlPct": -65.88,
+    "floorLamports": 1263018948,
+    "at": "2026-12-29T18:15:46.374Z"
    }
   ],
   "realised_xnt": -18.24126
