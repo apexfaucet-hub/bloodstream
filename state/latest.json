@@ -1,5 +1,5 @@
 {
- "at": "2027-01-02T08:35:02Z",
+ "at": "2027-01-02T09:05:02Z",
  "hl_account": {
   "address": "0x0BA8d43e0176324B5a6Ae68e64c37f64e734aE73",
   "account_value": 0.186101,
@@ -417,58 +417,8 @@
  },
  "money_desk": "MONEY DESK 2027-01-02\nOutside income: 24 h $0.133 (~0.11 EUR), 7 d $1.275 from 38 payers (23 new), 30 d $15.593\nTop products 7 d: contract-audit $0.05 (1 payers), whale-copy-radar $0.05 (1 payers), mcp-tool-update-check $0.05 (1 payers), dispatch-intent-route $0.04 (1 payers), agent-spotlight $0.03 (1 payers)\nCosts 7 d: spent outside $0.125, Arc faucet payouts $0.21 + gas $0.048. Net 7 d: $0.892\nBazaar ranks: token verdict 4; base token verdict 2; decode transaction 5; web search not in top 20; honeypot check base 9; token price not in top 20\nExperiment post-verdict: no payers before or after: did not move money, try a different lever\nExperiment relist-all-cdp: too few payers to judge (1 -> 2): leave it as it is, no undo, no repeat\nExperiment listing-text: too few payers to judge (1 -> 0): leave it as it is, no undo, no repeat\nExperiment base-price: no payers before or after: did not move money, try a different lever\nExperiment multichain-verdict: no payers before or after: did not move money, try a different lever\nExperiment payai-listing: too few payers to judge (3 -> 1): leave it as it is, no undo, no repeat\nExperiment chat-listing-words: too few payers to judge (1 -> 0): leave it as it is, no undo, no repeat\nExperiment new-tools-listing-words: no payers before or after: did not move money, try a different lever\nExperiment prediction-tools: no payers before or after: did not move money, try a different lever\nExperiment rwa-tools: no payers before or after: did not move money, try a different lever\nExperiment web-listing-words: MORE payers after (6 -> 10): keep, try the same move elsewhere\nExperiment prediction-names-fit-32: no payers before or after: did not move money, try a different lever\nExperiment gas-refill-target-045: no payers before or after: did not move money, try a different lever\nExperiment funding-gap: no payers before or after: did not move money, try a different lever\nExperiment funding-gap-premium: too few payers to judge (0 -> 1): leave it as it is, no undo, no repeat\nExperiment token-safety-words: too few payers to judge (1 -> 0): leave it as it is, no undo, no repeat\nExperiment named-the-unnamed-6: too few payers to judge (1 -> 0): leave it as it is, no undo, no repeat\nExperiment email-listing-words: too few payers to judge (1 -> 1): leave it as it is, no undo, no repeat\nExperiment bazaar-seo-2026-11-13: too few payers to judge (1 -> 0): leave it as it is, no undo, no repeat\nExperiment defi-dex-suite-2026-11-14: no payers before or after: did not move money, try a different lever\nExperiment html-markdown-seo-2026-11-14: too few payers to judge (3 -> 4): leave it as it is, no undo, no repeat\nExperiment hl-sol-trend-dip-2026-11-14: no payers before or after: did not move money, try a different lever\nExperiment money-door-2026-12-07: too few payers to judge (4 -> 3): leave it as it is, no undo, no repeat\nExperiment domain-check-price-2x-2026-12-08: too few payers to judge (2 -> 3): leave it as it is, no undo, no repeat\nExperim",
  "x1_dip_trader": {
-  "open": {
-   "CxfqsTnGQ6irNpFBEJwHWiepGh3WJTaLxEKSi5WBJieA": {
-    "mint": "EHca8R5L6dL5E6dHNaE6of9JSjMQ9uvBnrmXqffkdJTV",
-    "tokRaw": 87229718066,
-    "costLamports": 1943106074,
-    "t": 1796307019812,
-    "entry": 0.021485500410868177,
-    "sig": "3eterwDjzoPnePY12nT6stjvoSBZHwSG5uHd1JhQZrLGq8HfHPEACEpYuWt3h2CmNrKeL5XqiF1YEfYXLpwme1GY",
-    "poolXnt": 77724242965,
-    "tpPct": 10,
-    "tier": "std",
-    "dipPct": 18.45,
-    "brain": {
-     "w": 0,
-     "f": 1,
-     "l": 0,
-     "c": 0,
-     "h": -0.0563,
-     "score": 0.1888,
-     "mult": 1,
-     "hurst": 0.5088,
-     "half": 4.99,
-     "ent": 0.0278,
-     "gap": 0.1266
-    }
-   }
-  },
+  "open": {},
   "last_trades": [
-   {
-    "event": "red-exit-hold",
-    "pool": "ES8Y8dXgcZFm6kQCbnoKHDiHwaPz1nnmeecRSbgXtAAV",
-    "why": "under-floor",
-    "pnlPct": -46.18,
-    "floorLamports": 8837476960,
-    "at": "2026-12-27T00:57:49.214Z"
-   },
-   {
-    "event": "red-exit-hold",
-    "pool": "4QyyhuTkDeZVwfm464TVD5XKakTCuNLWAd4gR369ouy9",
-    "why": "under-floor",
-    "pnlPct": -47.1,
-    "floorLamports": 3390212530,
-    "at": "2026-12-27T00:57:49.237Z"
-   },
-   {
-    "event": "red-exit-hold",
-    "pool": "CxfqsTnGQ6irNpFBEJwHWiepGh3WJTaLxEKSi5WBJieA",
-    "why": "under-floor",
-    "pnlPct": -60.54,
-    "floorLamports": 1263018948,
-    "at": "2026-12-27T00:57:49.254Z"
-   },
    {
     "event": "red-exit-hold",
     "pool": "bTUYadJ9HxnRTjiygwPX6Z1tfpwarhbgnU4EbUQoydB",
@@ -674,9 +624,58 @@
     "pnlPct": -62.31,
     "floorLamports": 1263018948,
     "at": "2026-12-31T07:50:10.119Z"
+   },
+   {
+    "event": "start",
+    "wallet": "4zGbuYScnzb4Xe4ffiyfjufvpr6W1AN8jQdTyJV7Ly1M",
+    "pools": 162,
+    "probes": 112,
+    "smartWallets": 19,
+    "smartPools": 3,
+    "rule": {
+     "BUY_XNT": 5,
+     "MAX_POS": 160,
+     "RESERVE_XNT": 26.5,
+     "DIP_PCT": 7,
+     "TP_PCT": 8,
+     "SL_PCT": 100,
+     "MAX_HOLD_H": 168,
+     "sizeMult": 1.25,
+     "watchLimit": 1000,
+     "probeXnt": 2,
+     "maxNewBuys": 12,
+     "maxProbe": 40,
+     "deepPool": 0.025,
+     "deepCap": 0.1,
+     "recycleH": 2
+    },
+    "at": "2027-01-02T08:37:28.258Z"
+   },
+   {
+    "event": "exit-want",
+    "why": "time",
+    "piggySkim": 0,
+    "at": "2027-01-02T08:37:44.561Z"
+   },
+   {
+    "event": "sell",
+    "why": "time",
+    "pool": "CxfqsTnGQ6irNpFBEJwHWiepGh3WJTaLxEKSi5WBJieA",
+    "mint": "EHca8R5L6dL5E6dHNaE6of9JSjMQ9uvBnrmXqffkdJTV",
+    "xntBack": 1.093496561,
+    "cost": 1.943106074,
+    "pnlPct": -43.72,
+    "tier": "std",
+    "dipPct": 18.45,
+    "tpPct": 10,
+    "piggyXnt": 0,
+    "peakPnlPct": null,
+    "holdH": 714.45,
+    "sig": "23JZJiPinBazkZiyAXKHp52ZdZjN5bvy8VxqeQkULRg9dH4DCpja79vQ85AuMPcpm2TLVSTxs316tEhU6DRPcq9g",
+    "at": "2027-01-02T08:37:45.192Z"
    }
   ],
-  "realised_xnt": -18.24126
+  "realised_xnt": -19.09087
  },
  "last_apply": "unchanged"
 }
